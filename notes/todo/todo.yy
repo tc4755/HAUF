@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"todo",
+  "name":"todo",
+  "parent":{
+    "name":"_dev",
+    "path":"folders/_guide/_dev.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

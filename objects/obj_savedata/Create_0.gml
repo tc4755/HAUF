@@ -1,0 +1,1 @@
+global.roomreset = false

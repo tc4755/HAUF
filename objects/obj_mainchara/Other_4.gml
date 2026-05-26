@@ -1,0 +1,1 @@
+global.owroom = room

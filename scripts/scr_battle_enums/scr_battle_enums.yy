@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_battle_enums",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_battle_enums",
+  "parent":{
+    "name":"battle",
+    "path":"folders/scripts/battle.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

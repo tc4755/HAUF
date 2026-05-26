@@ -1,0 +1,15 @@
+mainchara = obj_mainchara
+showsoul = false
+showmainchara = true
+
+soulx = 0
+souly = 0
+with (mainchara) {
+	other.soulx = x - 5
+	other.souly = y - 13
+}
+
+clicks = 0
+
+alarm[0] = 1
+alarm[1] = 32

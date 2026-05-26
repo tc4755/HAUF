@@ -1,0 +1,1 @@
+mymsg = ["* (Dialogue set by instance)&^1* Ribbit."]

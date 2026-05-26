@@ -1,0 +1,17 @@
+## engine demo version history
+
+## prerelease
+- 0.0.1.0 - first release version
+	- 0.0.1.1
+		- fixed bug where the toy knife would temporarily disappear after being   
+		interacted with but not grabbed
+- 0.0.2
+	- shopkeepers now have talking sprites
+	- releasing left key while holding up and right will cause the player to  
+	  correctly face up instead of right
+	- when switching menu, previous battle menu now shows for a single frame,  
+	  like undertale
+	- in-battle speech bubbles are now undertale style
+	- fixed interact buffer softlock
+	- you can now run while frisk dancing
+	- settings menu is now data-driven, added volume controls

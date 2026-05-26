@@ -1,0 +1,20 @@
+## additions
+- green and purple soul, redo blue soul
+
+- keybind settings
+
+## bugs
+
+
+
+## things i should improve
+- random encounter system
+    - should allow for restricting encounters to certain areas of a room
+
+- game over screen
+    - allow custom death cutscenes
+
+
+## low priority, post-release, features
+- two shopkeepers at once
+- karma

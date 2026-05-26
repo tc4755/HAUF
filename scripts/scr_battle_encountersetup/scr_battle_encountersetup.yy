@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_battle_encountersetup",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_battle_encountersetup",
+  "parent":{
+    "name":"battle",
+    "path":"folders/scripts/battle.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

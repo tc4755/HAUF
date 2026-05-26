@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"monsters",
+  "name":"monsters",
+  "parent":{
+    "name":"battle",
+    "path":"folders/_guide/battle.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

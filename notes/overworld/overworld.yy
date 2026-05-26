@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"overworld",
+  "name":"overworld",
+  "parent":{
+    "name":"_guide",
+    "path":"folders/_guide.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
