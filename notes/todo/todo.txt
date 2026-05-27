@@ -1,6 +1,8 @@
 ## additions
 - green and purple soul, redo blue soul
 
+- maybe add sounds to config menu
+
 ## bugs
 
 
