@@ -6,7 +6,7 @@ if (waitingforkey) {
 		
 		switch (keyboard_key) {
 			case vk_enter:
-				if (current_keystring != "Invalid") {
+				if (current_key != vk_nokey) {
 					var thismenu = current_menuarray[menui]
 					
 					var controls = struct_get_names(global.controls)
