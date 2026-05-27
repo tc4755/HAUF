@@ -1,8 +1,6 @@
 ## additions
 - green and purple soul, redo blue soul
 
-- keybind settings
-
 ## bugs
 
 
