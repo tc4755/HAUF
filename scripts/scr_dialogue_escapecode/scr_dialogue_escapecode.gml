@@ -19,13 +19,13 @@ global.typercode = {
 function fc_dialogue_drawicon(icon, myx, myy) {
 	switch(icon) {
 		case "[Z]":
-			draw_text(myx - 1, myy, $"[{fc_getkeyname(global.controls.confirm)}]")
+			draw_text(myx - 1, myy, $"[{fc_input_controlname("confirm")}]")
 		break
 		case "[X]":
-			draw_text(myx - 1, myy, $"[{fc_getkeyname(global.controls.cancel)}]")
+			draw_text(myx - 1, myy, $"[{fc_input_controlname("cancel")}]")
 		break
 		case "[C]":
-			draw_text(myx - 1, myy, $"[{fc_getkeyname(global.controls.menu)}]")
+			draw_text(myx - 1, myy, $"[{fc_input_controlname("menu")}]")
 		break
 		
 		case "inf":

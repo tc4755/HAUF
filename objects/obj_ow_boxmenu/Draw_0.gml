@@ -13,9 +13,10 @@ draw_text(vx + 224, vy + 15, "BOX")
 draw_line(vx + 160, vy + 46, vx + 160, vy + 196)
 draw_line(vx + 161, vy + 46, vx + 161, vy + 196)
 
-//draw_text(vx + 100, vy + 203, $"Press [{fc_getkeyname(global.controls.cancel)}] to Finish")
-draw_text(vx + 100, vy + 203, $"Press [X] to Finish")
+draw_set_halign(fa_center)
+draw_text(vx + 158, vy + 203, $"Press [{fc_input_controlname("cancel")}] to Finish")
 
+draw_set_halign(fa_left)
 
 for (var i = 0; i < global.maxitems; i++) {
 	

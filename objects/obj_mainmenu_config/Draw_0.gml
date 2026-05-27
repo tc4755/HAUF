@@ -33,7 +33,7 @@ for (var i = 0; i < array_length(current_menuarray); i++) {
 			if (waitingforkey and selected)
 				draw_text(180, optiony, $"[ New Key: {current_keystring} ]")
 			else
-				draw_text(180, optiony, $"[{fc_getkeyname(thismenu.value)}]")
+				draw_text(180, optiony, $"[{fc_input_getkeyname(thismenu.value)}]")
 		break
     }
 	
@@ -47,7 +47,7 @@ draw_set_halign(fa_center)
 draw_set_colour(c_grey)
 
 if (current_menu == "")
-	draw_text_transformed(160, 216, $"(Press [{fc_getkeyname(global.controls.confirm)}] to apply option)", 1, 1, 0)
+	draw_text_transformed(160, 216, $"(Press [{fc_input_controlname("confirm")}] to apply option)", 1, 1, 0)
 
 if (waitingforkey)
 	draw_text_transformed(160, 216, "(Press [Enter] to apply / [Control] to cancel)", 1, 1, 0)

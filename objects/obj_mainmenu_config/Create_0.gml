@@ -135,4 +135,4 @@ current_menuarray = menu_root
 
 waitingforkey = false
 current_key = vk_nokey
-current_keystring = fc_getkeyname(vk_nokey)
+current_keystring = fc_input_getkeyname(vk_nokey)

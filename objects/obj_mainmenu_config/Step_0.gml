@@ -40,7 +40,7 @@ if (waitingforkey) {
 			break
 			
 			default:
-				var keyname = fc_getkeyname(keyboard_key)
+				var keyname = fc_input_getkeyname(keyboard_key)
 				if (keyname != "Invalid") {
 					current_key = keyboard_key
 					current_keystring = keyname
@@ -106,7 +106,7 @@ if (menui == -1) {
 			
 			case "key":
 				current_key = vk_nokey
-				current_keystring = fc_getkeyname(vk_nokey)
+				current_keystring = fc_input_getkeyname(vk_nokey)
 				waitingforkey = true
 			break
 			
