@@ -43,7 +43,12 @@ while (skips > 0) {
 						face = noone
 					} else {
 						tx = 58 * ((global.battlestate != BattleState.Outside) + 1)
-						face = global.facecode[$ string_copy(msg, progress, 2)] ?? noone
+						//face = global.facecode[$ string_copy(msg, progress, 2)] ?? noone
+						var facesprite = asset_get_index("spr_face_" + string_copy(msg, progress, 2))
+						if (asset_get_type(facesprite) == asset_sprite)
+							face = facesprite
+						else
+							face = noone
 					}
 					progress++
 				break

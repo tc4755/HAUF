@@ -1,5 +1,3 @@
-menui = -1
-
 menu_root = [
     {
         name : "MASTER VOLUME",
@@ -64,16 +62,22 @@ menu_submenu = {
 		{
 			name : "CONFIRM",
 			type : "key",
+			
+			key : "confirm",
 			value : fc_config_controls("confirm"),
 		},
 		{
 			name : "CANCEL",
 			type : "key",
+			
+			key : "cancel",
 			value : fc_config_controls("cancel"),
 		},
 		{
 			name : "MENU",
 			type : "key",
+			
+			key : "menu",
 			value : fc_config_controls("menu"),
 			
 			br : true
@@ -81,21 +85,29 @@ menu_submenu = {
 		{
 			name : "DOWN",
 			type : "key",
+			
+			key : "down",
 			value : fc_config_controls("down"),
 		},
 		{
 			name : "RIGHT",
 			type : "key",
+			
+			key : "right",
 			value : fc_config_controls("right"),
 		},
 		{
 			name : "UP",
 			type : "key",
+			
+			key : "up",
 			value : fc_config_controls("up"),
 		},
 		{
 			name : "LEFT",
 			type : "key",
+			
+			key : "left",
 			value : fc_config_controls("left"),
 			
 			br : true
@@ -104,15 +116,23 @@ menu_submenu = {
 			name : "RESET TO DEFAULT",
 			
 			apply : method(other, function() {
-				
+				fc_config_controls_reset()
+				for (var i = 0; i < array_length(current_menuarray); i++) {
+					var thismenu = current_menuarray[i]
+					
+					if (struct_exists(thismenu, "type") and thismenu.type == "key")
+						thismenu.value = global.controls[$ thismenu.key]
+				}
 			})
 		}
 	]
 }
 
+menui = -1
+
 current_menu = "" // "" for root. if anything else then submenu
-current_menustruct = menu_root
+current_menuarray = menu_root
 
 waitingforkey = false
-
-ini_open("config.ini")
+current_key = vk_nokey
+current_keystring = fc_getkeyname(vk_nokey)

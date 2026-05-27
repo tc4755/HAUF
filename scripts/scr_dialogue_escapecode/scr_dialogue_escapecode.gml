@@ -11,11 +11,6 @@ global.textcolor = {
 	p : c_pink			// p - pink
 }
 
-global.facecode = {
-	T0 : spr_face_tor0,
-	F0 : spr_floweynice
-}
-
 global.typercode = {
 	BT : TyperID.BattleFlavor,
 	OW : TyperID.Overworld
@@ -24,13 +19,13 @@ global.typercode = {
 function fc_dialogue_drawicon(icon, myx, myy) {
 	switch(icon) {
 		case "[Z]":
-			draw_text(myx - 1, myy, "[Z]")
+			draw_text(myx - 1, myy, $"[{fc_getkeyname(global.controls.confirm)}]")
 		break
 		case "[X]":
-			draw_text(myx - 1, myy, "[X]")
+			draw_text(myx - 1, myy, $"[{fc_getkeyname(global.controls.cancel)}]")
 		break
 		case "[C]":
-			draw_text(myx - 1, myy, "[C]")
+			draw_text(myx - 1, myy, $"[{fc_getkeyname(global.controls.menu)}]")
 		break
 		
 		case "inf":

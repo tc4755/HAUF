@@ -33,12 +33,12 @@ Here is a table of the tags:
 
 | Tag    | Usage                                                                                                  |
 |--------|--------------------------------------------------------------------------------------------------------|
-| \      | Gamemaker-specific. Use \" to make a quote symbol                                                      |
+| \      | Gamemaker-specific. Use `\"` to make a quote symbol                                                    |
 | &      | Newline. If your dialogue has asterisks and the new line doesn't start with one, put 2 spaces after it |
 | ^[1-9] | Delay for interval, usually 1                                                                          |
 | \\c    | Set text color. Available colors are defined in global.textcolor. Invalid sets back to default.        |
 | \\i    | Draws an icon. Icon codes are defined in fc_dialogue_drawicons                                         |
-| \\F    | Set dialogue faceplate. Faces are defined in global.facecode                                           |
+| \\F    | Set dialogue faceplate. Faces are defined at `/sprites/dialogue/face` as `spr_face_[ID]`               |
 | \\?    | Start choicer. Automatically skips to end of message.                                                  |
 | %      | Enable/disable text skipping                                                                           |
 | %%     | Skip current dialogue message                                                                          |
