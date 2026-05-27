@@ -52,12 +52,18 @@ if (waitingforkey) {
 	exit
 }
 
-if (obj_input.pressup and menui > -1)
-	menui--
+if (obj_input.pressup) {
+	if (menui > -1)
+		menui--
+	else
+		menui = array_length(current_menuarray) - 1
+}
 
 if (obj_input.pressdown) {
 	if (menui + 1 < array_length(current_menuarray))
 		menui++
+	else
+		menui = -1
 }
 
 if (menui == -1) {
