@@ -6,7 +6,7 @@ enum TyperID {
 	SpeechBubble
 }
 
-function fc_dialogue_typersetup(_typer) {
+function dialogue_typersetup(_typer) {
 	// default values
 	basecolor = c_white
 	sounds = []

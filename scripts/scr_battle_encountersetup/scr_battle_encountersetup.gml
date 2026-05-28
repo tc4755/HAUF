@@ -1,4 +1,4 @@
-function fc_battle_encountersetup() {
+function battle_encountersetup() {
 	global.mon = []
 	global.canflee = true
 	global.flavortext = ""
@@ -26,8 +26,8 @@ function fc_battle_encountersetup() {
 		case EncounterID.QuickEncounterTest:
 			quickmode = true
 			
-			fc_battle_boxsize_general(264, 180)
-			fc_battle_box_centersoul()
+			battle_boxsize_general(264, 180)
+			battle_box_centersoul()
 			
 			instance_create_depth(0, 200, obj_battle_box.depth - 1, obj_bltptn_quicktest)
 		break

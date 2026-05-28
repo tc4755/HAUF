@@ -4,12 +4,12 @@ if (!file_exists(global.currentsave)) {
 	exit
 }
 
-var sv = fc_save_get()
+var sv = save_get()
 data = {
 	name : sv.stat.name,
 	lv : sv.stat.lv,
 	time : sv.game.time,
-	roomname : fc_room_getname(sv.game.roomid)
+	roomname : room_getname(sv.game.roomid)
 }
 
 var minute = floor(data.time / (30 * 60))

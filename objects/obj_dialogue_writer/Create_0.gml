@@ -26,7 +26,7 @@ sounds = []
 
 frame = 0
 
-fc_dialogue_typersetup(typer)
+dialogue_typersetup(typer)
 textcolor = basecolor
 
 if (!instant) {

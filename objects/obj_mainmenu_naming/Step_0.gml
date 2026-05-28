@@ -87,7 +87,7 @@ switch (stage) {
 			if (cursor[1] == 0)
 				stage = 1
 			else if (cursor[1] == 1) {
-				fc_save_new(name)
+				save_new(name)
 			}
 		}
 	break

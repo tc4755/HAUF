@@ -1,4 +1,4 @@
-function fc_save_new(newname) {
+function save_new(newname) {
 	global.save = {
 		// general game data
 		game : {
@@ -58,28 +58,28 @@ function fc_save_new(newname) {
 		}
 	}
 	
-	fc_stats_lvcheck()
+	stats_lvcheck()
 	room_goto(global.save.game.roomid)
 }
 
-function fc_save_get() {
+function save_get() {
 	var file = buffer_load(global.currentsave)
 	var jsave = buffer_read(file, buffer_text)
 	buffer_delete(file)
 	return json_parse(jsave)
 }
 
-function fc_save_save() {
+function save_save() {
 	var file = file_text_open_write(global.currentsave)
 	var save = json_stringify(global.save, true)
 	file_text_write_string(file, save)
 	file_text_close(file)
 }
 
-function fc_save_load() {
+function save_load() {
 	if (file_exists(global.currentsave))
-		global.save = fc_save_get()
-	fc_stats_lvcheck()
+		global.save = save_get()
+	stats_lvcheck()
 	room_goto(global.save.game.roomid)
 	global.roomreset = true
 }

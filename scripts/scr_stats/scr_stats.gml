@@ -21,7 +21,7 @@ global.lvexp = [0,
 	99999	// 20
 ]
 
-function fc_stats_heal(amount) {
+function stats_heal(amount) {
 	var oldhp = global.save.stat.hp
 	if (global.save.stat.hp < global.maxhp)
 		global.save.stat.hp = min(global.save.stat.hp + amount, global.maxhp)
@@ -32,7 +32,7 @@ function fc_stats_heal(amount) {
 	}
 }
 
-function fc_stats_lvcheck() {
+function stats_lvcheck() {
 	var oldlv = global.save.stat.lv
 	for (var i = 20; i > 0; i--)
 		if (global.save.stat.xp >= global.lvexp[i]) {
@@ -47,12 +47,12 @@ function fc_stats_lvcheck() {
 		
 	global.atkraw = (global.save.stat.lv * 2) + 8
 	global.defraw = ceil(global.save.stat.lv / 4) + 9
-	fc_stats_atkdef()
+	stats_atkdef()
 	
 	return global.save.stat.lv - oldlv
 }
 
-function fc_stats_atkdef() {
+function stats_atkdef() {
 	var atk = 0
 	var def = 0
 	switch (global.save.stat.armor) {

@@ -8,6 +8,6 @@ interact_begin = function() {
 	interacting = true
 	
 	global.msg = ["\\FT0* Terrel from Underground"]
-	dialoguebox = fc_dialogue_create()
+	dialoguebox = dialogue_create()
 	dialoguei++
 }

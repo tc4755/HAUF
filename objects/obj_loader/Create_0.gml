@@ -51,6 +51,6 @@ global.encounter = 0
 global.interacting = false
 	
 // config
-fc_config_init()
+config_init()
 audio_group_load(audiogroup_music)
 display_set_gui_size(640, 480)

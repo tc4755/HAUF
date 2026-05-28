@@ -65,7 +65,7 @@ if (!transitioning) switch (global.battlestate) {
 		global.canconfirmtext = false
 		global.msg = ["   "]
 		for (var i = 0; i < (page < maxpage ? 4 : ((array_length(global.save.item) - 1) % 4) + 1); i++) {
-			var name = string("* {0}", fc_item_get_nameshort(global.save.item[i + (page * 4)]))
+			var name = string("* {0}", item_get_nameshort(global.save.item[i + (page * 4)]))
 			global.msg[0] += name + string_repeat(" ", 15 - string_length(name))
 			if (i == 1)
 				global.msg[0] += "&   "

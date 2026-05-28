@@ -14,7 +14,7 @@ draw_line(vx + 160, vy + 46, vx + 160, vy + 196)
 draw_line(vx + 161, vy + 46, vx + 161, vy + 196)
 
 draw_set_halign(fa_center)
-draw_text(vx + 158, vy + 203, $"Press [{fc_input_controlname("cancel")}] to Finish")
+draw_text(vx + 158, vy + 203, $"Press [{input_controlname("cancel")}] to Finish")
 
 draw_set_halign(fa_left)
 
@@ -22,7 +22,7 @@ for (var i = 0; i < global.maxitems; i++) {
 	
 	if (i < array_length(global.save.item)) {
 		draw_set_colour(c_white)
-		draw_text(vx + 34, vy + 36 + (i * 16), fc_item_get_name(global.save.item[i]))
+		draw_text(vx + 34, vy + 36 + (i * 16), item_get_name(global.save.item[i]))
 		
 	} else {
 		draw_set_colour(c_red)
@@ -39,7 +39,7 @@ if (variable_struct_exists(global.save.storage, boxid)) {
 		
 		if (i < array_length(thisbox)) {
 			draw_set_colour(c_white)
-			draw_text(vx + 185, vy + 36 + (i * 16), fc_item_get_name(thisbox[i]))
+			draw_text(vx + 185, vy + 36 + (i * 16), item_get_name(thisbox[i]))
 			
 		} else {
 			draw_set_colour(c_red)

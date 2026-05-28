@@ -15,7 +15,7 @@ if (waitingforkey) {
 						if (control == thismenu.key) continue
 						
 						if (global.controls[$ control] == current_key) {
-							var newkey = fc_config_controls(control, thismenu.value)
+							var newkey = config_controls(control, thismenu.value)
 							
 							for (var ii = 0; ii < array_length(current_menuarray); ii++) {
 								var option = current_menuarray[ii]
@@ -29,7 +29,7 @@ if (waitingforkey) {
 					}
 					
 					thismenu.value = current_key
-					fc_config_controls(thismenu.key, current_key)
+					config_controls(thismenu.key, current_key)
 					
 					waitingforkey = false
 				}
@@ -40,7 +40,7 @@ if (waitingforkey) {
 			break
 			
 			default:
-				var keyname = fc_input_getkeyname(keyboard_key)
+				var keyname = input_getkeyname(keyboard_key)
 				if (keyname != "Invalid") {
 					current_key = keyboard_key
 					current_keystring = keyname
@@ -112,7 +112,7 @@ if (menui == -1) {
 			
 			case "key":
 				current_key = vk_nokey
-				current_keystring = fc_input_getkeyname(vk_nokey)
+				current_keystring = input_getkeyname(vk_nokey)
 				waitingforkey = true
 			break
 			

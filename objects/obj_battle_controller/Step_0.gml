@@ -2,7 +2,7 @@ switch (global.battlestate) {
 	case BattleState.Buttons:
 		global.msg = [global.flavortext]
 		if (statejustchanged) {
-			fc_battle_boxsize_reset()
+			battle_boxsize_reset()
 			event_user(0)
 			statejustchanged = false
 		}
@@ -19,7 +19,7 @@ switch (global.battlestate) {
 				array_push(choices[0], instance_exists(global.mon[i]) and !global.mon[i].away, false)
 			
 			var oldtop = global.boxsize.y1
-			fc_battle_boxsize_reset()
+			battle_boxsize_reset()
 			if (monamount > 3)
 				global.boxsize.y1 -= (monamount - 3) * 32
 			with (obj_battle_box) event_user(0)
@@ -64,7 +64,7 @@ switch (global.battlestate) {
 	case BattleState.FightQte:
 		if (statejustchanged) {
 			statejustchanged = false
-			fc_battle_boxsize_reset()
+			battle_boxsize_reset()
 			obj_battle_soul.x = -999
 			instance_create_depth(global.boxsize.x1 + 1, global.boxsize.y1 + 1, -10, obj_battle_fightqte_target)
 			event_user(0)
@@ -79,7 +79,7 @@ switch (global.battlestate) {
 			global.msg = [selmon.act_text]
 			
 			var oldtop = global.boxsize.y1
-			fc_battle_boxsize_reset()
+			battle_boxsize_reset()
 			var actsize = ceil(array_length(selmon.act_map) / 2)
 			if (actsize > 3)
 				global.boxsize.y1 -= (actsize - 3) * 32
@@ -118,7 +118,7 @@ switch (global.battlestate) {
 		if (statejustchanged) {
 			page = 0
 			statejustchanged = false
-			fc_battle_boxsize_reset()
+			battle_boxsize_reset()
 			maxpage = ceil(array_length(global.save.item) / 4) - 1
 			choices = array_create(maxpage, array_create(4, true))
 			choices[maxpage] = array_create(4, false)
@@ -133,7 +133,7 @@ switch (global.battlestate) {
 			event_user(0)
 		}
 		if (obj_input.confirm) {
-			fc_item_use((page * 4) + cursor)
+			item_use((page * 4) + cursor)
 		}
 		event_user(1)
 	break
@@ -141,7 +141,7 @@ switch (global.battlestate) {
 	case BattleState.Dialogue:
 		if (statejustchanged) {
 			obj_battle_soul.x = -999
-			fc_battle_boxsize_reset()
+			battle_boxsize_reset()
 			event_user(0)
 			statejustchanged = false
 		}
@@ -169,7 +169,7 @@ switch (global.battlestate) {
 	
 	case BattleState.MonTurn:
 		if (!quickmode and global.monturnprogress >= global.monamount - global.awaymonsters) {
-			fc_battle_boxsize_reset()
+			battle_boxsize_reset()
 			obj_battle_box.matching = false
 			global.battlestate = BattleState.MonTurnEnd
 		}
@@ -188,7 +188,7 @@ switch (global.battlestate) {
 	case BattleState.Mercy:
 		if (statejustchanged) {
 			statejustchanged = false
-			fc_battle_boxsize_reset()
+			battle_boxsize_reset()
 			page = 0
 			cursor = 0
 			global.msg = ["   * Spare"]
@@ -245,7 +245,7 @@ switch (global.battlestate) {
 			audio_play_sound(snd_flee, 1, false)
 			audio_stop_sound(music)
 			
-			var rew = fc_battle_rewards()
+			var rew = battle_rewards()
 			if (array_equals(rew, [0, 0, 0]))
 				switch (round(random(20))) {
 					case 0:
@@ -272,11 +272,11 @@ switch (global.battlestate) {
 		if (!won) {
 			won = true
 			obj_battle_soul.x = -999
-			fc_battle_boxsize_reset()
+			battle_boxsize_reset()
 			obj_battle_box.instant = true
 			audio_stop_sound(music)
 			
-			var rew = fc_battle_rewards()
+			var rew = battle_rewards()
 			global.msg = [string(global.wintext, rew[1], rew[0])]
 			if (rew[2] > 0)
 				global.msg[0] += "&* Your LOVE increased."
@@ -284,7 +284,7 @@ switch (global.battlestate) {
 			event_user(0)
 		}
 		if (won and obj_input.confirm and writer.done) {
-			fc_battle_end()
+			battle_end()
 		}
 	break
 	

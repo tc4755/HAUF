@@ -11,7 +11,7 @@ global.celldata = {
 			global.msg = [ "\\FT0* Hello" ]
 			with (obj_ow_menu) {
 				state = MenuState.Inactive
-				mywriter = fc_dialogue_create()
+				mywriter = dialogue_create()
 			}
 		}
 	},

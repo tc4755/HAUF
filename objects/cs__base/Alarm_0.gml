@@ -1,4 +1,7 @@
-if (stage > array_length(data) - 1) exit
+if (stage > array_length(data) - 1) {
+	instance_destroy()
+	exit
+}
 
 data[stage].action()
 
@@ -9,9 +12,11 @@ if (dialogue)
 if (!dialogue) {
 	if (variable_struct_exists(data[stage], "delay"))
 		alarm[0] = data[stage].delay
+	else
+		alarm[0] = 1
 } else {
 	awaitdialogue = true
-	dialoguebox = fc_dialogue_create()
+	dialoguebox = dialogue_create()
 }
 
 stage++

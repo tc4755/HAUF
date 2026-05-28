@@ -26,7 +26,7 @@ for (var i = 1; i <= progress; i++) {
 				break
 				
 				case "i":
-					fc_dialogue_drawicon(string_copy(msg, i + 1, 3), myx + vx, myy + vy)
+					dialogue_drawicon(string_copy(msg, i + 1, 3), myx + vx, myy + vy)
 					myx += spacingx
 					i += 3
 				break

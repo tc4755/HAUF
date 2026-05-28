@@ -5,10 +5,10 @@ dialoguei = 0
 mymsg = ["* (Froggit text)&^1* Ribbit."]
 
 interact_begin = function() {
+	dialoguei = 0
 	global.interacting = true
 	interacting = true
 	
 	global.msg = mymsg
-	dialoguebox = fc_dialogue_create()
-	dialoguei++
+	dialoguebox = dialogue_create()
 }

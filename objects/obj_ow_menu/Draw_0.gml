@@ -51,7 +51,7 @@ if (state != MenuState.None and state != MenuState.Save) {
 			draw_set_colour(c_white)
 			draw_set_font(fnt_overworld)
 			for (var i = 0; i < array_length(global.save.item); i++)
-				draw_text(vx + 116, vy + 40 + (i * 16), fc_item_get_name(global.save.item[i]))
+				draw_text(vx + 116, vy + 40 + (i * 16), item_get_name(global.save.item[i]))
 			
 			draw_text(vx + 116, vy + 180, "USE")
 			draw_text(vx + 164, vy + 180, "INFO")
@@ -81,8 +81,8 @@ if (state != MenuState.None and state != MenuState.Save) {
 			draw_text(labelx, vy + 88, string("HP  {0} / {1}", global.save.stat.hp, global.maxhp))
 			draw_text(labelx, vy + 120, string("AT  {0} ({1})", global.atkraw - 10, global.atkit))
 			draw_text(labelx, vy + 136, string("DF  {0} ({1})", global.defraw - 10, global.defit))
-			draw_text(labelx, vy + 166, string("WEAPON: {0}", fc_item_get_name(global.save.stat.weapon)))
-			draw_text(labelx, vy + 182, string("ARMOR: {0}", fc_item_get_name(global.save.stat.armor)))
+			draw_text(labelx, vy + 166, string("WEAPON: {0}", item_get_name(global.save.stat.weapon)))
+			draw_text(labelx, vy + 182, string("ARMOR: {0}", item_get_name(global.save.stat.armor)))
 			draw_text(labelx, vy + 202, string("GOLD: {0}", global.save.stat.gold))
 			
 			draw_text(valuex, vy + 120, string("EXP: {0}", global.save.stat.xp))

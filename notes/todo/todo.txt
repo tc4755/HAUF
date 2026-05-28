@@ -3,6 +3,8 @@
 
 - option to hide mouse like deltarune
 
+- proper gold calculation for sparing
+
 ## bugs
 
 

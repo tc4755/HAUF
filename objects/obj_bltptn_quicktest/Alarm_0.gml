@@ -1,1 +1,1 @@
-fc_battle_end()
+battle_end()

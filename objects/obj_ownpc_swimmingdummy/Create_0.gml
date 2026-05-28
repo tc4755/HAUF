@@ -8,6 +8,6 @@ interact_begin = function() {
 	interacting = true
 	
 	global.msg = ["* Dummy text"]
-	dialoguebox = fc_dialogue_create()
+	dialoguebox = dialogue_create()
 	dialoguei++
 }

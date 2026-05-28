@@ -1,6 +1,6 @@
 // i had to recover this script with undertalemodtool
 
-function fc_item_add(item) {
+function item_add(item) {
     if (array_length(global.save.item) < global.maxitems) {
         array_push(global.save.item, item)
         return true
@@ -8,21 +8,21 @@ function fc_item_add(item) {
         return false
 }
 
-function fc_item_get_name(which) {
+function item_get_name(which) {
 	return global.iteminfo[which].name
 }
-function fc_item_get_nameshort(which) {
+function item_get_nameshort(which) {
 	return global.iteminfo[which].namesh
 }
-function fc_item_get_info(which) {
+function item_get_info(which) {
 	return global.iteminfo[which].info
 }
-function fc_item_get_droppable(which) {
+function item_get_droppable(which) {
 	return global.iteminfo[which].droppable
 }
 
 
-function fc_item_use(slot) {
+function item_use(slot) {
     var item = global.save.item[slot]
     var dialogue = true
     var heal = 0
@@ -51,7 +51,7 @@ function fc_item_use(slot) {
             global.save.item[slot] = global.save.stat.armor
             global.save.stat.armor = item
             audio_play_sound(snd_equip, 1, false)
-            fc_stats_atkdef()
+            stats_atkdef()
 		break
         
         case Item.ToyKnife:
@@ -59,7 +59,7 @@ function fc_item_use(slot) {
             global.save.item[slot] = global.save.stat.weapon
             global.save.stat.weapon = item
             audio_play_sound(snd_equip, 1, false)
-            fc_stats_atkdef()
+            stats_atkdef()
 		break
         
         default:
@@ -69,7 +69,7 @@ function fc_item_use(slot) {
     }
     
     if (heal != 0) {
-        var info = fc_stats_heal(heal)
+        var info = stats_heal(heal)
         audio_play_sound(snd_heal, 1, false)
         
         if (!info.maxed)
@@ -90,7 +90,7 @@ function fc_item_use(slot) {
         }
         
         if (global.battlestate == BattleState.Outside) {
-            mywriter = fc_dialogue_create()
+            mywriter = dialogue_create()
         } else {
             global.battlestate = BattleState.Dialogue
             nextstate = BattleState.MonTalking

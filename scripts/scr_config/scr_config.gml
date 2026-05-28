@@ -1,5 +1,5 @@
 #region config main
-	function fc_config_vol_master() {
+	function config_vol_master() {
 	    ini_open("config.ini")
 		var val = ini_read_real("Config", "MasterVolume", 100)
 		ini_write_real("Config", "MasterVolume", val)
@@ -10,7 +10,7 @@
 		return val
 	}
 	
-	function fc_config_vol_music() {
+	function config_vol_music() {
 	    ini_open("config.ini")
 		var val = ini_read_real("Config", "MusicVolume", 100)
 		ini_write_real("Config", "MusicVolume", val)
@@ -21,7 +21,7 @@
 	    return val
 	}
 	
-	function fc_config_vol_sfx() {
+	function config_vol_sfx() {
 	    ini_open("config.ini")
 		var val = ini_read_real("Config", "SfxVolume", 100)
 		ini_write_real("Config", "SfxVolume", val)
@@ -32,7 +32,7 @@
 	    return val
 	}
 	
-	function fc_config_windowsize(resize = true) {
+	function config_windowsize(resize = true) {
 		ini_open("config.ini")
 		var scale = ini_read_real("Config", "WindowScale", round(display_get_dpi_y() / 96))
 		ini_write_real("Config", "WindowScale", scale)
@@ -48,7 +48,7 @@
 #endregion
 
 #region config controls
-	function fc_config_controls(controlname, newkey) {
+	function config_controls(controlname, newkey) {
 		if (!variable_struct_exists(global.controls, controlname)) {
 			show_debug_message("Control config was given invalid control name of {0}", controlname)
 			return vk_nokey
@@ -63,7 +63,7 @@
 		return val
 	}
 	
-	function fc_config_controls_reset() {
+	function config_controls_reset() {
 		ini_open("config.ini")
 		var controlnames = struct_get_names(global.controls)
 		for (var i = 0; i < array_length(controlnames); i++) {
@@ -75,14 +75,14 @@
 	}
 #endregion
 
-function fc_config_init() {
-	fc_config_vol_master()
-	fc_config_vol_music()
-	fc_config_vol_sfx()
-	fc_config_windowsize()
+function config_init() {
+	config_vol_master()
+	config_vol_music()
+	config_vol_sfx()
+	config_windowsize()
 	
 	var controlnames = struct_get_names(global.controls)
 	for (var i = 0; i < array_length(controlnames); i++) {
-		fc_config_controls(controlnames[i])
+		config_controls(controlnames[i])
 	}
 }

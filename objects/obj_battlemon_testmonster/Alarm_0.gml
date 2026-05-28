@@ -7,8 +7,8 @@ if (away or global.awaymonsters >= global.monamount) exit
 if (lowhp)
 	global.flavortext = string("* TestMonster {0} has low HP.", myid)
 
-fc_battle_boxsize_general(264, 180)
-fc_battle_box_centersoul()
+battle_boxsize_general(264, 180)
+battle_box_centersoul()
 
 
 global.typer = TyperID.SpeechBubble

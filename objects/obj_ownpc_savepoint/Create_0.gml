@@ -11,7 +11,7 @@ interact_begin = function() {
 	
 	audio_play_sound(snd_heal, 1, false)
 	global.msg = mymsg
-	dialoguebox = fc_dialogue_create()
+	dialoguebox = dialogue_create()
 }
 
 interact_chain = function() {

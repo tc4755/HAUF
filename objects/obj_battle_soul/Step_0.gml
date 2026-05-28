@@ -63,5 +63,5 @@ if (global.save.stat.hp <= 0 and global.battlestate != BattleState.GameOver) {
 }
 
 if (global.battlestate == BattleState.Fleeing and x < 40) {
-	fc_battle_end(true)
+	battle_end(true)
 }

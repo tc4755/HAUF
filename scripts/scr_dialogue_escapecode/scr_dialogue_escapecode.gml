@@ -16,16 +16,16 @@ global.typercode = {
 	OW : TyperID.Overworld
 }
 
-function fc_dialogue_drawicon(icon, myx, myy) {
+function dialogue_drawicon(icon, myx, myy) {
 	switch(icon) {
 		case "[Z]":
-			draw_text(myx - 1, myy, $"[{fc_input_controlname("confirm")}]")
+			draw_text(myx - 1, myy, $"[{input_controlname("confirm")}]")
 		break
 		case "[X]":
-			draw_text(myx - 1, myy, $"[{fc_input_controlname("cancel")}]")
+			draw_text(myx - 1, myy, $"[{input_controlname("cancel")}]")
 		break
 		case "[C]":
-			draw_text(myx - 1, myy, $"[{fc_input_controlname("menu")}]")
+			draw_text(myx - 1, myy, $"[{input_controlname("menu")}]")
 		break
 		
 		case "inf":

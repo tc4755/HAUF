@@ -58,7 +58,7 @@ Press Esc or F7 to exit the console."
 	break
 
 	case "battle_stop":
-		fc_battle_end()
+		battle_end()
 		room_goto(global.owroom)
 		output += "Exited battle"
 	break

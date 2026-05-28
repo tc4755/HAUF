@@ -8,4 +8,4 @@ type = BulletType.Gray
 image_alpha = 0.75
 
 audio_play_sound(snd_heal, 1, false)
-fc_stats_heal(3)
+stats_heal(3)

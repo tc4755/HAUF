@@ -97,15 +97,15 @@ switch (state) {
 			state = MenuState.Inactive
 			switch (menui[2]) {
 				case 0:
-					fc_item_use(menui[1])
+					item_use(menui[1])
 				break
 				case 1:
-					global.msg = fc_item_get_info(global.save.item[menui[1]])
-					mywriter = fc_dialogue_create()
+					global.msg = item_get_info(global.save.item[menui[1]])
+					mywriter = dialogue_create()
 				break
 				case 2:
-					iname = fc_item_get_name(global.save.item[menui[1]])
-					if (fc_item_get_droppable(global.save.item[menui[1]])) {
+					iname = item_get_name(global.save.item[menui[1]])
+					if (item_get_droppable(global.save.item[menui[1]])) {
 						array_delete(global.save.item, menui[1], 1)
 						switch (irandom(18)) {
 							case 0:
@@ -130,7 +130,7 @@ switch (state) {
 					} else {
 						global.msg = [string("* You couldn't throw away&  the {0}.", iname)]
 					}
-					mywriter = fc_dialogue_create()
+					mywriter = dialogue_create()
 				break
 			}
 		}
@@ -176,7 +176,7 @@ if (state == MenuState.Save) {
 	if (obj_input.confirm) {
 		obj_input.confirm = false
 		if (savemenui == 0) {
-			fc_save_save()
+			save_save()
 			event_user(0)
 			audio_play_sound(snd_save, 1, false)
 			savemenui = -1

@@ -12,7 +12,7 @@ global.default_controls = {
 global.controls = variable_clone(global.default_controls)
 
 
-function fc_input_getkeyname(keycode) {
+function input_getkeyname(keycode) {
 	switch (keycode) {
 		case vk_nokey:	return "None"
 		case vk_left:	return "Left"
@@ -89,6 +89,6 @@ function fc_input_getkeyname(keycode) {
 	}
 }
 
-function fc_input_controlname(controlname) {
-	return fc_input_getkeyname(global.controls[$ controlname] ?? "")
+function input_controlname(controlname) {
+	return input_getkeyname(global.controls[$ controlname] ?? "")
 }

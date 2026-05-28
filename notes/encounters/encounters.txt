@@ -36,12 +36,12 @@ You can create one by setting `quickmode` to `true`, and setting the battle box 
 case EncounterId.MyQuickEncounter:
 	quickmode = true
 				
-	fc_battle_boxsize_general(264, 180)
-	fc_battle_box_centersoul()
+	battle_boxsize_general(264, 180)
+	battle_box_centersoul()
 	instance_create_depth(0, 200, obj_battle_box.depth - 1, obj_bltptn_myquickencountercontroller)
 break
 ```
 
 The encounter won't end by itself.  
 So use a bullet pattern as its controller,
-with an alarm set to run `fc_battle_end()`.
+with an alarm set to run `battle_end()`.

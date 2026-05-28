@@ -4,7 +4,7 @@ global.save.battlemoral.fledlast = false
 global.awaymonsters = 0
 global.deadmonsters = 0
 global.turn = 0
-fc_battle_boxsize_reset()
+battle_boxsize_reset()
 global.bubblesdone = false
 
 //global.battlestate = BattleState.Buttons
@@ -31,4 +31,4 @@ cursorx = 0
 cursory = 0
 uigridright = 0
 
-fc_battle_encountersetup()
+battle_encountersetup()

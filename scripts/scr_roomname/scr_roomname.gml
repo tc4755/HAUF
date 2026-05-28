@@ -1,4 +1,4 @@
-function fc_room_getname(fcroom) {
+function room_getname(fcroom) {
 	switch (fcroom) {
 		case room_ow_ruinstemp:
 			return "Ruins - Entrance"

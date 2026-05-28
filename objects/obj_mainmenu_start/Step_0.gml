@@ -13,7 +13,7 @@ if (obj_input.down)
 
 if (obj_input.confirm) {
 	if (menui == 0) {
-		fc_save_load()
+		save_load()
 	} else if (menui == 1) {
 		instance_destroy()
 		instance_create_depth(0, 0, depth, obj_mainmenu_naming)

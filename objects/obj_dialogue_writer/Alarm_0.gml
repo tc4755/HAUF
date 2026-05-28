@@ -56,7 +56,7 @@ while (skips > 0) {
 				// typer
 				case "T":
 					typer = global.typercode[$ string_copy(msg, ++progress, 2)]
-					fc_dialogue_typersetup(typer)
+					dialogue_typersetup(typer)
 					progress++
 				break
 				
