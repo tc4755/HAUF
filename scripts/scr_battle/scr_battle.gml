@@ -1,9 +1,10 @@
 /**
  * Starts a battle.
- * @param {Enum.EncounterID} encounter
+ * @param {Enum.EncounterID} encounter ID of target encounter. Otherwise, it will use `global.encounterid`.
  */
 function battle_start(_encounter) {
-	global.encounterid = _encounter
+	if (!is_undefined(_encounter))
+		global.encounterid = _encounter
 	return instance_create_depth(0, 0, -99999, obj_battle_trans)
 }
 

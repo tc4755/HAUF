@@ -36,9 +36,8 @@ Press Esc or F7 to exit the console."
 	break
 	
 	case "quickbattle":
-		global.encounterid = EncounterID.QuickEncounterTest
 		audio_pause_sound(obj_music.mus)
-		instance_create_depth(0, 0, -99999, obj_battle_trans)
+		battle_start(EncounterID.QuickEncounterTest)
 		output += "Quick encounter should start.\nExit console if you don't want to die."
 	break
 
