@@ -11,5 +11,7 @@ with (mainchara) {
 
 clicks = 0
 
+audio_pause_sound(obj_music.mus)
+
 alarm[0] = 1
 alarm[1] = 32
