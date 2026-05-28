@@ -1,7 +1,7 @@
 ## additions
 - green and purple soul, redo blue soul
 
-- maybe add sounds to config menu
+- option to hide mouse like deltarune
 
 ## bugs
 
@@ -13,6 +13,8 @@
 
 - game over screen
     - allow custom death cutscenes
+
+- localization
 
 
 ## low priority, post-release, features

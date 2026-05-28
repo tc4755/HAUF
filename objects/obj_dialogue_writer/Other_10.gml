@@ -2,6 +2,7 @@
 
 msgid++
 progress = 0
+
 if (msgid >= array_length(msgs))
 	instance_destroy()
 else {

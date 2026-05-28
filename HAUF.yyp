@@ -81,7 +81,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.15",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"HAUF",
   "resources":[
@@ -189,9 +189,9 @@
     {"id":{"name":"scr_battle","path":"scripts/scr_battle/scr_battle.yy",},},
     {"id":{"name":"scr_celldata","path":"scripts/scr_celldata/scr_celldata.yy",},},
     {"id":{"name":"scr_config","path":"scripts/scr_config/scr_config.yy",},},
-    {"id":{"name":"scr_dialogue_create","path":"scripts/scr_dialogue_create/scr_dialogue_create.yy",},},
     {"id":{"name":"scr_dialogue_escapecode","path":"scripts/scr_dialogue_escapecode/scr_dialogue_escapecode.yy",},},
     {"id":{"name":"scr_dialogue_typersetup","path":"scripts/scr_dialogue_typersetup/scr_dialogue_typersetup.yy",},},
+    {"id":{"name":"scr_dialogue","path":"scripts/scr_dialogue/scr_dialogue.yy",},},
     {"id":{"name":"scr_enums","path":"scripts/scr_enums/scr_enums.yy",},},
     {"id":{"name":"scr_inputsystem","path":"scripts/scr_inputsystem/scr_inputsystem.yy",},},
     {"id":{"name":"scr_itemfunc","path":"scripts/scr_itemfunc/scr_itemfunc.yy",},},

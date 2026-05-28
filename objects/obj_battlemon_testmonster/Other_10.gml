@@ -8,10 +8,6 @@ switch (lastaction) {
 	break
 		
 	case 1:
-		global.choices = [
-			[5, 2], // x, y
-			[17, 2],
-		]
 		global.msg = ["* You talk to the TestMonster."]
 	break
 		

@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"scr_dialogue_create",
+  "%Name":"scr_dialogue",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"scr_dialogue_create",
+  "name":"scr_dialogue",
   "parent":{
     "name":"dialogue",
     "path":"folders/scripts/dialogue.yy",
