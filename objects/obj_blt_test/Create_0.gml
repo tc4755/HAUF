@@ -4,7 +4,7 @@ atk = 6
 
 soul = obj_battle_soul
 
-move_towards_point(soul.x, soul.y, 4)
+move_towards_point(soul.x, soul.y, 3)
 image_angle = direction
 
 alarm[0] = 120

@@ -60,7 +60,7 @@ data = [
 				hspeed = 0
 				vspeed = 0
 			}
-			obj_camera.myf_shake()
+			obj_camera.start_shake()
 			audio_play_sound(snd_screenshake, 1, false)
 			global.msg = ["\\FT0* I am very proud of your&  cutscene,^1 little one."]
 		},

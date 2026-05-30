@@ -13,7 +13,7 @@ shake = {
  * @param {real} strength Intensity of shake. Also affects how long it will take to end.
  * @param {bool} diagonal If true, use Undertale-style screen shake. Otherwise use normal style.
 */
-function myf_shake(_strength = 2, _diag = false) {
+function start_shake(_strength = 2, _diag = false) {
 	shake.shaking = true
 	shake.strength = _strength
 	shake.diagonal = _diag

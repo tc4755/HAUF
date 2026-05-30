@@ -16,4 +16,4 @@ else if (global.save.stat.hp > 1)
 obj_battle_soul.iframe = global.invtime
 	
 audio_play_sound(snd_hurt, 1, false)
-obj_camera.myf_shake()
+obj_camera.start_shake()

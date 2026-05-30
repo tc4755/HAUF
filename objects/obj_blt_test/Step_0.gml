@@ -1,0 +1,1 @@
+image_angle -= lengthdir_x(4, direction)
