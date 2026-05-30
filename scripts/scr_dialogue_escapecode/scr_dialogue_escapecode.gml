@@ -16,6 +16,11 @@ global.typercode = {
 	OW : TyperID.Overworld
 }
 
+// sounds that can be played by writer
+global.textsfx = {
+	SV : snd_save
+}
+
 function dialogue_drawicon(icon, myx, myy) {
 	switch(icon) {
 		case "[Z]":

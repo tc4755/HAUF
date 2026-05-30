@@ -15,7 +15,7 @@ if (canmove and !global.interacting) {
 	
 	modspeed = basespeed
 	var newspeed = modspeed + round(runmod / (runtimer++ <= 60 ? (runtimer++ <= 10 ? 2 : 1.5) : 1))
-	if (obj_input.holdcancel)// and !place_meeting(x + (newspeed * dirx), y + (newspeed * diry), collisions))
+	if (obj_input.holdcancel)
 		modspeed = newspeed
 	else
 		runtimer = 0

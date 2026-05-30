@@ -1,6 +1,7 @@
 /// @desc typewriter
 
 var delay = typespeed
+var usetalksound = true
 
 while (skips > 0) {
 	var oldprog = progress
@@ -55,8 +56,16 @@ while (skips > 0) {
 				
 				// typer
 				case "T":
-					typer = global.typercode[$ string_copy(msg, ++progress, 2)]
+					typer = global.typercode[$ string_copy(msg, ++progress, 2)] ?? 0
 					dialogue_typersetup(typer)
+					progress++
+				break
+				
+				// play sound
+				case "s":
+					var sound = global.textsfx[$ string_copy(msg, ++progress, 2)] ?? noone
+					audio_play_sound(sound, 1, false)
+					usetalksound = false
 					progress++
 				break
 				
@@ -84,10 +93,12 @@ while (skips > 0) {
 }
 skips = 1
 
-if (array_length(sounds) != 0 and string_char_at(msg, progress) != " ") {
-	for (var i = 0; i < array_length(sounds); i++)
-		audio_stop_sound(sounds[i])
-	audio_play_sound(sounds[irandom(array_length(sounds) - 1)], 1, false)
+if (usetalksound) {
+	if (array_length(sounds) != 0 and string_char_at(msg, progress) != " ") {
+		for (var i = 0; i < array_length(sounds); i++)
+			audio_stop_sound(sounds[i])
+		audio_play_sound(sounds[irandom(array_length(sounds) - 1)], 1, false)
+	}
 }
 
 if (progress >= string_length(msg))

@@ -33,6 +33,7 @@ for (var i = 1; i <= progress; i++) {
 				
 				case "F":
 				case "T":
+				case "s":
 					i += 2
 				break
 				

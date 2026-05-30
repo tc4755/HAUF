@@ -17,7 +17,15 @@ function dialogue_typersetup(_typer) {
 	
 	// set for each typer
 	// this is where you should make new typers
+	// the first one is default
 	switch (_typer) {
+		case TyperID.Overworld:
+			font = fnt_overworld
+			spacingx = 8
+			spacingy = 18
+			sounds = [snd_talk_generic]
+		break
+		
 		case TyperID.BattleFlavor:
 			font = fnt_large
 			shake = 0.5005
@@ -30,13 +38,6 @@ function dialogue_typersetup(_typer) {
 			shake = 0.5005
 			spacingx = 16
 			spacingy = 32
-		break
-		
-		case TyperID.Overworld:
-			font = fnt_overworld
-			spacingx = 8
-			spacingy = 18
-			sounds = [snd_talk_generic]
 		break
 		
 		case TyperID.Large:
