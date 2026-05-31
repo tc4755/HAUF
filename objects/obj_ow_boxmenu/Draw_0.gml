@@ -7,6 +7,7 @@ draw_set_colour(c_black)
 draw_rectangle(vx + 11, vy + 11, vx + 309, vy + 229, false)
 
 draw_set_colour(c_white)
+draw_set_font(fnt_overworld)
 draw_text(vx + 52, vy + 15, "INVENTORY")
 draw_text(vx + 224, vy + 15, "BOX")
 

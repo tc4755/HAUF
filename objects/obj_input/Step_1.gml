@@ -22,7 +22,7 @@ if (!global.paused) {
 }
 
 if (keyboard_check(vk_escape)) {
-	if (quittimer < 20)
+	if (quittimer < 20 and room != room_startmenu)
 		quittimer++
 	else
 		game_end()

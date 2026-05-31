@@ -2,6 +2,9 @@
 
 event_inherited()
 
+if (dead)
+	global.flavortext = string($"* TestMonster {myid} has low HP.^2&* Of course it would^1. It's dead.")
+
 if (away or global.awaymonsters >= global.monamount) exit
 
 if (lowhp)

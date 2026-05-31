@@ -32,7 +32,7 @@ add_item(	Item.Bandage,
 )
 add_item(	Item.FadedRibbon,
 	"Faded Ribbon",
-	["* \"Faded Ribbon\" - Armor DF 3&* If you're cuter,^1 monsters won't hit you as hard."],
+	["* \"Faded Ribbon\" - Armor DF 3&* If you're cuter,^1 monsters\n  won't hit you as hard."],
 	"Ribbon"
 )
 add_item(	Item.ToyKnife,

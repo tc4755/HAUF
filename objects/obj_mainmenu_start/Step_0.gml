@@ -15,7 +15,7 @@ if (obj_input.confirm) {
 	if (menui == 0) {
 		save_load()
 	} else if (menui == 1) {
-		instance_destroy()
+		active = false
 		instance_create_depth(0, 0, depth, obj_mainmenu_naming)
 		exit
 	} else if (menui == 2) {

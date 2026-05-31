@@ -43,13 +43,14 @@ function battle_rewards() {
 	for (var i = 0; i < array_length(global.mon); i++) {
 		var mon = global.mon[i]
 		if (mon != noone and mon.away) {
-			addgold += mon.goldreward
 			if (mon.dead) {
 				addexp += mon.expreward
+				addgold += mon.goldreward_kill
 				addkills++
 				global.save.battlemoral.killedlast = true
 			}
 			if (mon.spared) {
+				addgold += mon.goldreward_spare
 				addspares++
 				global.save.battlemoral.sparedlast = true
 			}

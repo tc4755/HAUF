@@ -151,8 +151,8 @@ if (!global.interacting) {
 		}
 		
 		with (instance_place(x + (oldspeed * dirx), y + (oldspeed * diry), obj_ownpc__contact)) {
-			//other.x = other.xprevious
-			//other.y = other.yprevious
+			other.x = other.xprevious
+			other.y = other.yprevious
 			event_user(0)
 		}
 	}

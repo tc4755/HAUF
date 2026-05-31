@@ -37,7 +37,7 @@ switch (mode) {
 		if (x != xprevious or y != yprevious)
 			moving = true
 	break
-	
+	/*
 	case SoulMode.Blue:
 		image_blend = #003cff
 		if (active) {
@@ -55,6 +55,7 @@ switch (mode) {
 		} else
 			vspeed = 0
 	break
+	*/
 }
 
 if (global.save.stat.hp <= 0 and global.battlestate != BattleState.GameOver) {

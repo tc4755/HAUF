@@ -1,5 +1,6 @@
 /// @desc ui grid
 switch (stage) {
+	// type name
 	case 0:
 		var oldc = cursor[0]
 		var oldpage = page
@@ -65,10 +66,18 @@ switch (stage) {
 		}
 
 		if (obj_input.confirm) {
-			if (cursor[0] < 54)
+			obj_input.confirm = false
+			if (cursor[0] < 54) {
 				name = string_copy(name, 1, 5) + chars[cursor[0]]
-			else if (cursor[0] = 61 and name != "") {
+			} else if (cursor[0] = 61 and name != "") {
 				stage = 1
+			} else if (cursor[0] == 56) {
+				if (instance_exists(obj_mainmenu_start)) {
+					instance_destroy()
+					obj_mainmenu_start.active = true
+				} else {
+					game_end()
+				}
 			}
 		}
 
@@ -77,6 +86,7 @@ switch (stage) {
 				name = string_delete(name, -1, 1)
 	break
 	
+	// do you want this name?
 	case 1:
 		if (obj_input.pressleft and cursor[1] == 1)
 			cursor[1]--

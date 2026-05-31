@@ -5,13 +5,30 @@
 	- 0.0.1.1
 		- fixed bug where the toy knife would temporarily disappear after being   
 		interacted with but not grabbed
-- 0.0.2
-	- shopkeepers now have talking sprites
-	- releasing left key while holding up and right will cause the player to  
-	  correctly face up instead of right
-	- when switching menu, previous battle menu now shows for a single frame,  
-	  like undertale
-	- in-battle speech bubbles are now undertale style
-	- fixed interact buffer softlock
-	- you can now run while frisk dancing
-	- settings menu is now data-driven, added volume controls
+	
+	- 0.0.2
+		- 0.0.2.0
+			- minor stuff:
+				- releasing left key while holding up and right will cause the player to  
+				  correctly face up instead of right
+				- fixed interact buffer softlock
+				- sound tag
+			- settings menu is now data-driven, added volume controls
+			- when switching menu, previous battle menu now shows for a single frame,  
+			  like undertale
+			- shopkeepers now have talking sprites
+			- in-battle speech bubbles are now undertale style
+			- you can now run while frisk dancing
+			- froggit npc changes
+			- separated reward amounts for spare and gold
+		
+		- 0.0.2.1
+			- fixed faded ribbon description going off box
+			- removed press S to do dust anim debug keybind
+			- contact NPCs move you back now
+			- quit in reset screen
+			- esc immediately closes in naming screen - ut accurate
+		
+		- 0.0.2.2
+			- fixed battle room persistence causing unreachable jank
+			- adjust position of newline in faded ribbon desc

@@ -1,12 +1,7 @@
 ## additions
-- green and purple soul, redo blue soul
-
-- option to hide mouse like deltarune
-
-- proper gold calculation for sparing
+- press X to go back in config menu
 
 ## bugs
-
 
 
 ## things i should improve
@@ -22,3 +17,4 @@
 ## low priority, post-release, features
 - two shopkeepers at once
 - karma
+- green and purple soul, redo blue soul

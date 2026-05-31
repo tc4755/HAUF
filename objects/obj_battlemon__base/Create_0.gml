@@ -16,7 +16,8 @@ act_map = [				// which ACTs on UI grid are selectable:
 
 hurtsound = noone		// sound on hurt. noone means no sound
 
-goldreward = 2			// gold given on kill or spare
+goldreward_spare = 2	// gold given on spare
+goldreward_kill = 2		// gold given on kill, % given on spare when hurt
 expreward = 2			// exp given on kill
 
 hpbarwidth = 100		// width of hp bar
