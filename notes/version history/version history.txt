@@ -32,3 +32,5 @@
 		- 0.0.2.2
 			- fixed battle room persistence causing unreachable jank
 			- adjust position of newline in faded ribbon desc
+			- added shop label color
+			- added a talk to the shopkeeper than uses it

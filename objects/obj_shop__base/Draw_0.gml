@@ -53,11 +53,15 @@ switch (state) {
 		}
 		
 		for (var i = 0; i < min(array_length(buydata) + 1, 5); i++) {
-			if (i < array_length(buydata))
+			if (i < array_length(buydata)) {
+				draw_set_colour(buydata[i][$ "labelcolor"] ?? c_white)
 				draw_text(60, 260 + (i * 40), buydata[i].label)
-			else
+			} else {
+				draw_set_colour(c_white)
 				draw_text(60, 260 + (array_length(buydata) * 40), "Exit")
+			}
 		}
+		draw_set_colour(c_white)
 		
 		if (state = ShopState.Buy)
 			draw_sprite_ext(spr_ow_soul, 0, 30, 268 + (cursor.buy * 40), 2, 2, 0, c_red, 1)
@@ -72,10 +76,13 @@ switch (state) {
 	
 	case ShopState.Talk:
 		for (var i = 0; i < min(array_length(talkdata) + 1, 5); i++) {
-			if (i < array_length(talkdata))
+			if (i < array_length(talkdata)) {
+				draw_set_colour(talkdata[i][$ "labelcolor"] ?? c_white)
 				draw_text(60, 260 + (i * 40), talkdata[i].label)
-			else
+			} else {
+				draw_set_colour(c_white)
 				draw_text(60, 260 + (array_length(talkdata) * 40), "Exit")
+			}
 		}
 		draw_sprite_ext(spr_ow_soul, 0, 30, 268 + (cursor.talk * 40), 2, 2, 0, c_red, 1)
 	break

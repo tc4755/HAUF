@@ -1,6 +1,5 @@
 ## additions
 - press X to go back in config menu
-- NEW indicator in shop talk menu
 
 ## bugs
 
