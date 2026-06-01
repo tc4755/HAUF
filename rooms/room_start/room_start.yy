@@ -6,11 +6,11 @@
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
+    {"name":"inst_6F6E0219","path":"rooms/room_start/room_start.yy",},
     {"name":"inst_36C65D67","path":"rooms/room_start/room_start.yy",},
     {"name":"inst_73A8BF08","path":"rooms/room_start/room_start.yy",},
     {"name":"inst_3C1707DD","path":"rooms/room_start/room_start.yy",},
     {"name":"inst_417788BF","path":"rooms/room_start/room_start.yy",},
-    {"name":"inst_6F6E0219","path":"rooms/room_start/room_start.yy",},
     {"name":"inst_4ABCAB23","path":"rooms/room_start/room_start.yy",},
   ],
   "isDnd":false,

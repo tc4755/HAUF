@@ -22,9 +22,12 @@ if (!global.paused) {
 }
 
 if (keyboard_check(vk_escape)) {
+	if (instance_exists(obj_debugger) and obj_debugger.open)
+		quittimer = -1
+	
 	if (quittimer < 20 and room != room_startmenu)
 		quittimer++
-	else
+	else if (quittimer >= 0)
 		game_end()
 } else
 	quittimer = 0

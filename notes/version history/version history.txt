@@ -36,4 +36,6 @@
 			- added a talk to the shopkeeper that uses it
 			- fixed backspace button in naming screen being broken
 			- fixed bandage not working properly
-			
+			- fixed game over screen playing ruins music
+			- fixed oversight where pressing esc in debugger while in the
+			  start menu would close the game

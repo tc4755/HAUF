@@ -80,6 +80,13 @@ function save_load() {
 	if (file_exists(global.currentsave))
 		global.save = save_get()
 	stats_lvcheck()
+	
+	with (obj_music) {
+		audio_stop_sound(mus)
+		volume = 1
+		fade = 0
+	}
+	
 	room_goto(global.save.game.roomid)
 	global.roomreset = true
 }
