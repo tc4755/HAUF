@@ -40,3 +40,4 @@
 			- fixed game over screen playing ruins music
 			- fixed oversight where pressing esc in debugger while in the
 			  start menu would close the game
+			- add "LOADING..." text to loading screen (on most pcs this won't be visible)
