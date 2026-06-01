@@ -24,12 +24,13 @@
 		
 		- 0.0.2.1
 			- fixed faded ribbon description going off box
-			- removed press S to do dust anim debug keybind
+			- removed press S to do dust anim debug keybinds
 			- contact NPCs move you back now
 			- quit in reset screen
 			- esc immediately closes in naming screen - ut accurate
 		
-		- 0.0.2.2
+	- 0.0.3
+		- 0.0.3.0
 			- fixed battle room persistence causing unreachable jank
 			- adjust position of newline in faded ribbon desc
 			- added shop label color
