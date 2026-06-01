@@ -64,13 +64,13 @@ switch (stage) {
 				else cursor[0] = 56
 			}
 		}
-
+		
+		var backspace = false
+		
 		if (obj_input.confirm) {
 			obj_input.confirm = false
 			if (cursor[0] < 54) {
 				name = string_copy(name, 1, 5) + chars[cursor[0]]
-			} else if (cursor[0] = 61 and name != "") {
-				stage = 1
 			} else if (cursor[0] == 56) {
 				if (instance_exists(obj_mainmenu_start)) {
 					instance_destroy()
@@ -78,10 +78,14 @@ switch (stage) {
 				} else {
 					game_end()
 				}
+			} else if (choices[0][58]) {
+				backspace = true
+			} else if (cursor[0] = 61 and name != "") {
+				stage = 1
 			}
 		}
-
-		if (obj_input.cancel or (obj_input.confirm and cursor[0] == 58))
+		
+		if (obj_input.cancel or backspace)
 			if (string_length(name))
 				name = string_delete(name, -1, 1)
 	break

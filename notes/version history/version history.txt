@@ -33,4 +33,7 @@
 			- fixed battle room persistence causing unreachable jank
 			- adjust position of newline in faded ribbon desc
 			- added shop label color
-			- added a talk to the shopkeeper than uses it
+			- added a talk to the shopkeeper that uses it
+			- fixed backspace button in naming screen being broken
+			- fixed bandage not working properly
+			

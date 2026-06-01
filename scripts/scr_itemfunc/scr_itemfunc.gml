@@ -39,13 +39,17 @@ function item_use(slot) {
             
             heal = 10
 		break
+		
+		case Item.Bandage:
+			global.msg = ["* You re-applied the bandage.\n* Still kind of gooey."]
+			heal = 10
+		break
         
         case Item.Stick:
             remove = false
             global.msg = ["* You threw the stick away.&^1* Then picked it back up."]
-            break
-        
-        case Item.Bandage:
+		break
+		
 		case Item.FadedRibbon:
             remove = false
             global.save.item[slot] = global.save.stat.armor
