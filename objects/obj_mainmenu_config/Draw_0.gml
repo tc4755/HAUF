@@ -51,3 +51,5 @@ if (current_menu == "")
 
 if (waitingforkey)
 	draw_text_transformed(160, 216, "(Press [Enter] to apply / [Control] to cancel)", 1, 1, 0)
+
+draw_set_halign(fa_left)

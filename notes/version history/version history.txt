@@ -42,3 +42,5 @@
 			  start menu would close the game
 			- add "LOADING..." text to loading screen (on most pcs this won't be visible)
 			- press x to go back in config menu
+			- made the doors in the demo as janky as the ones in undertale
+			- made c skipping better
