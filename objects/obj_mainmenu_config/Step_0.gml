@@ -30,12 +30,11 @@ if (waitingforkey) {
 					
 					thismenu.value = current_key
 					config_controls(thismenu.key, current_key)
-					
-					waitingforkey = false
 				}
-			case vk_control:
 				waitingforkey = false
+			break
 			
+			case vk_control:
 			case vk_shift:
 			break
 			
@@ -66,20 +65,18 @@ if (obj_input.pressdown) {
 		menui = -1
 }
 
-if (menui == -1) {
-    if (obj_input.confirm) {
-		if (current_menu == "") {
-	        obj_input.confirm = false
-	        instance_destroy()
-	        with (obj_mainmenu_start) active = true
-	        with (obj_mainmenu_naming) active = true
-		} else {
-			current_menu = ""
-			current_menuarray = menu_root
-			menui = -1
-		}
-    }
-} else {
+if (menui == -1 and obj_input.confirm) or (obj_input.cancel) {
+	if (current_menu == "") {
+		obj_input.confirm = false
+		instance_destroy()
+		with (obj_mainmenu_start) active = true
+		with (obj_mainmenu_naming) active = true
+	} else {
+		current_menu = ""
+		current_menuarray = menu_root
+		menui = -1
+	}
+} else if (menui != -1) {
 	var thismenu = current_menuarray[menui]
     
     switch (thismenu[$ "type"] ?? "") {
