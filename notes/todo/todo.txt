@@ -1,5 +1,4 @@
 ## additions
-- press X to go back in config menu
 - add an example intro
 
 ## bugs
