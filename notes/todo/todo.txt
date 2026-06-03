@@ -1,6 +1,7 @@
 ## additions
 - add an example intro
 - add the screen where it tells you how to play on first launch
+- game over music
 
 ## bugs
 
