@@ -91,7 +91,8 @@ if (!global.interacting) {
 			if (allow) {
 				y += modspeed * diry
 			} else {
-				if (canfriskdance and obj_input.up and obj_input.down and !place_meeting(x, y + (modspeed), collisions)) {
+				var friskdancing = canfriskdance and obj_input.up and obj_input.down
+				if (friskdancing and !place_meeting(x, y + (oldspeed), collisions)) {
 					alarm[0] = 1
 					diry = 1
 					facing = Facing.Down

@@ -29,4 +29,5 @@ swimming = false
 dirx = 0
 diry = 0
 
+// other
 image_speed = 0
