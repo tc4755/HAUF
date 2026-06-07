@@ -9,8 +9,8 @@
   "name":"obj_loader",
   "overriddenProperties":[],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"start",
+    "path":"folders/objects/start.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_exc",
+    "path":"sprites/spr_exc/spr_exc.yy",
+  },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

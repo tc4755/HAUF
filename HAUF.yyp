@@ -31,6 +31,7 @@
     {"$GMFolder":"","%Name":"strike","folderPath":"folders/objects/battle/strike.yy","name":"strike","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"transition","folderPath":"folders/objects/battle/transition.yy","name":"transition","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"dialogue","folderPath":"folders/objects/dialogue.yy","name":"dialogue","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"start","folderPath":"folders/objects/start.yy","name":"start","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"overworld","folderPath":"folders/objects/overworld.yy","name":"overworld","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"collision","folderPath":"folders/objects/overworld/collision.yy","name":"collision","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"special","folderPath":"folders/objects/overworld/collision/special.yy","name":"special","resourceType":"GMFolder","resourceVersion":"2.0",},

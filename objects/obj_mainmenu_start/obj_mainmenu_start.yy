@@ -10,8 +10,8 @@
   "name":"obj_mainmenu_start",
   "overriddenProperties":[],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"start",
+    "path":"folders/objects/start.yy",
   },
   "parentObjectId":null,
   "persistent":false,

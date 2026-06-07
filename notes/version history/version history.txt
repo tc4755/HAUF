@@ -3,18 +3,18 @@
 ## prerelease
 - 0.0.1.0 - first release version
 	- 0.0.1.1
-		- fixed bug where the toy knife would temporarily disappear after being   
+		- fixed bug where the toy knife would temporarily disappear after being
 		interacted with but not grabbed
 	
 	- 0.0.2
 		- 0.0.2.0
 			- minor stuff:
-				- releasing left key while holding up and right will cause the player to  
+				- releasing left key while holding up and right will cause the player to
 				  correctly face up instead of right
 				- fixed interact buffer softlock
 				- sound tag
 			- settings menu is now data-driven, added volume controls
-			- when switching menu, previous battle menu now shows for a single frame,  
+			- when switching menu, previous battle menu now shows for a single frame,
 			  like undertale
 			- shopkeepers now have talking sprites
 			- in-battle speech bubbles are now undertale style
@@ -37,10 +37,11 @@
 			- added a talk to the shopkeeper that uses it
 			- fixed backspace button in naming screen being broken
 			- fixed bandage not working properly
-			- fixed game over screen playing ruins music
+			- fixed game over screen playing overworld music
 			- fixed oversight where pressing esc in debugger while in the
 			  start menu would close the game
 			- add "LOADING..." text to loading screen (on most pcs this won't be visible)
 			- press x to go back in config menu
 			- made the doors in the demo as janky as the ones in undertale
 			- made c skipping better
+			- added a sprite to loader object (this does nothing btw)

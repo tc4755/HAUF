@@ -1,6 +1,6 @@
 {
   "$GMFont":"",
-  "%Name":"fnt_battle",
+  "%Name":"fnt_large",
   "AntiAlias":0,
   "applyKerning":0,
   "ascender":26,
@@ -117,7 +117,7 @@
   "last":0,
   "lineHeight":32,
   "maintainGms1Font":false,
-  "name":"fnt_battle",
+  "name":"fnt_large",
   "parent":{
     "name":"fonts",
     "path":"folders/fonts.yy",
