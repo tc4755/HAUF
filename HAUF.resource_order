@@ -205,6 +205,7 @@
     {"name":"spr_maincharal","order":1,"path":"sprites/spr_maincharal/spr_maincharal.yy",},
     {"name":"spr_maincharar","order":2,"path":"sprites/spr_maincharar/spr_maincharar.yy",},
     {"name":"spr_maincharau","order":3,"path":"sprites/spr_maincharau/spr_maincharau.yy",},
+    {"name":"spr_npc","order":8,"path":"sprites/spr_npc/spr_npc.yy",},
     {"name":"spr_ow_soul","order":3,"path":"sprites/spr_ow_soul/spr_ow_soul.yy",},
     {"name":"spr_ownpc_box","order":1,"path":"sprites/spr_ownpc_box/spr_ownpc_box.yy",},
     {"name":"spr_ownpc_candydish","order":4,"path":"sprites/spr_ownpc_candydish/spr_ownpc_candydish.yy",},

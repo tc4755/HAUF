@@ -271,6 +271,7 @@
     {"id":{"name":"spr_maincharal","path":"sprites/spr_maincharal/spr_maincharal.yy",},},
     {"id":{"name":"spr_maincharar","path":"sprites/spr_maincharar/spr_maincharar.yy",},},
     {"id":{"name":"spr_maincharau","path":"sprites/spr_maincharau/spr_maincharau.yy",},},
+    {"id":{"name":"spr_npc","path":"sprites/spr_npc/spr_npc.yy",},},
     {"id":{"name":"spr_ow_soul","path":"sprites/spr_ow_soul/spr_ow_soul.yy",},},
     {"id":{"name":"spr_ownpc_box","path":"sprites/spr_ownpc_box/spr_ownpc_box.yy",},},
     {"id":{"name":"spr_ownpc_candydish","path":"sprites/spr_ownpc_candydish/spr_ownpc_candydish.yy",},},
