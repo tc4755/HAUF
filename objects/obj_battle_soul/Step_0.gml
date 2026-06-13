@@ -1,7 +1,7 @@
 if (iframe > 0) {
 	iframe--
 	image_speed = 1
-} else if (sprite_index != spr_battle_soul_gtfo) {
+} else if (global.battlestate != BattleState.Fleeing) {
 	image_index = 0
 	image_speed = 0
 }
