@@ -44,5 +44,9 @@
 			- press x to go back in config menu
 			- made the doors in the demo as janky as the ones in undertale
 			- made c skipping better
-			- added a sprite to loader object (this does nothing btw)
+			- added a sprite to loader object (this does nothing)
 			- changed battle theme
+			- testmonster dialogue fixes
+			- writer relies less on buggy global variables
+			- fixed bug where you could skip the battle flavor text, leading to weird
+			  behavior

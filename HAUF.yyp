@@ -200,6 +200,7 @@
     {"id":{"name":"scr_roomname","path":"scripts/scr_roomname/scr_roomname.yy",},},
     {"id":{"name":"scr_save","path":"scripts/scr_save/scr_save.yy",},},
     {"id":{"name":"scr_stats","path":"scripts/scr_stats/scr_stats.yy",},},
+    {"id":{"name":"mus_battle0","path":"sounds/mus_battle0/mus_battle0.yy",},},
     {"id":{"name":"mus_ruins","path":"sounds/mus_ruins/mus_ruins.yy",},},
     {"id":{"name":"mus_shop","path":"sounds/mus_shop/mus_shop.yy",},},
     {"id":{"name":"snd_battlestart","path":"sounds/snd_battlestart/snd_battlestart.yy",},},
