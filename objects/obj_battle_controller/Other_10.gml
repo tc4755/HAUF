@@ -18,6 +18,7 @@ if (!transitioning) switch (global.battlestate) {
 		global.canconfirmtext = false
 		global.msg = [global.flavortext]
 		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writer)
+		writer.skippable = false
 	break
 	
 	case BattleState.Dialogue:
