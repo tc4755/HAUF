@@ -1,5 +1,6 @@
 ## additions
 - add an example intro
+	- maybe use the cutscene system for it
 - add the screen where it tells you how to play on first launch
 - game over music
 
