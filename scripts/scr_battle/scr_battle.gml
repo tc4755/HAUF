@@ -58,6 +58,7 @@ function battle_rewards() {
 	global.save.battlemoral.kills += addkills
 	global.save.areas[$ global.save.game.currentarea].population -= addkills
 	global.save.battlemoral.spares += addspares
+	
 	var addlv = stats_lvcheck()
 	if (addlv > 0)
 		audio_play_sound(snd_lvincrease, 1, false)
