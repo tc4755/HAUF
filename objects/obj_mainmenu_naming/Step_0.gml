@@ -78,9 +78,9 @@ switch (stage) {
 				} else {
 					game_end()
 				}
-			} else if (choices[0][58]) {
+			} else if (cursor[0] == 58) {
 				backspace = true
-			} else if (cursor[0] = 61 and name != "") {
+			} else if (cursor[0] == 61 and name != "") {
 				stage = 1
 			}
 		}

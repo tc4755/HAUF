@@ -15,7 +15,7 @@ function battle_encountersetup() {
 		
 		case EncounterID.TestEncounter:
 			global.flavortext = "* Test encounter"
-			music = audio_play_sound(mus_approachingbass, 2, true)
+			music = audio_play_sound(mus_battle0, 2, true)
 			global.mon = [
 				instance_create_depth(65, 240, 10, obj_battlemon_testmonster),
 				instance_create_depth(268, 240, 10, obj_battlemon_testmonster),

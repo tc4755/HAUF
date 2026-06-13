@@ -45,3 +45,4 @@
 			- made the doors in the demo as janky as the ones in undertale
 			- made c skipping better
 			- added a sprite to loader object (this does nothing btw)
+			- changed battle theme
