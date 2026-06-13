@@ -1,5 +1,7 @@
 /// @desc text confirm
 
+show_debug_message("confirmed")
+
 msgid++
 progress = 0
 

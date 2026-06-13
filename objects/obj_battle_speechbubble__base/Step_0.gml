@@ -11,7 +11,6 @@ if (!done and writer.done) {
 }
 
 if (done and !instance_exists(writer)) {
-	global.canskiptext = true
 	global.bubblesdone = true
 	instance_destroy()
 }

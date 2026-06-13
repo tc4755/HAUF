@@ -24,9 +24,6 @@ function battle_end(fadeslowly = false) {
     
 	global.battlestate = BattleState.Outside
 	global.typer = TyperID.Overworld
-	global.instawrite = false
-	global.canconfirmtext = true
-	global.canskiptext = true
 	
 	global.interacting = false
 }

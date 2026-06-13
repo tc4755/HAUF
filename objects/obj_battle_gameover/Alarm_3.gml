@@ -1,9 +1,5 @@
 stage = 3
 
-global.canconfirmtext = true
-global.canskiptext = true
-global.instawrite = false
-
 global.typer = TyperID.Large
 global.msg = [
 	"  Placeholder GAMEOVER",

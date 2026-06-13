@@ -19,8 +19,6 @@ global.paused = false
 // dialogue
 global.typer = TyperID.Overworld
 global.instawrite = false
-global.canconfirmtext = true
-global.canskiptext = true
 	
 // stats
 global.maxitems = 8

@@ -14,16 +14,15 @@ var wy = (global.boxsize.y1) + 15
 
 if (!transitioning) switch (global.battlestate) {
 	case BattleState.Buttons:
-		global.instawrite = false
-		global.canconfirmtext = false
 		global.msg = [global.flavortext]
 		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writer)
-		writer.skippable = false
+		with (writer) {
+			skippable = false
+			confirmable = false
+		}
 	break
 	
 	case BattleState.Dialogue:
-		global.instawrite = false
-		global.canconfirmtext = true
 		writer = instance_create_depth(wx, wy, -1000, obj_dialogue_writer)
 	break
 	
@@ -56,14 +55,13 @@ if (!transitioning) switch (global.battlestate) {
 	case BattleState.Fleeing:
 		global.typer = TyperID.BattleMenu
 		global.instawrite = true
-		global.canconfirmtext = false
 		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writer)
+		writer.confirmable = false
 	break
 	
 	case BattleState.ItemSelect:
 		global.typer = TyperID.BattleMenu
 		global.instawrite = true
-		global.canconfirmtext = false
 		global.msg = ["   "]
 		for (var i = 0; i < (page < maxpage ? 4 : ((array_length(global.save.item) - 1) % 4) + 1); i++) {
 			var name = string("* {0}", item_get_nameshort(global.save.item[i + (page * 4)]))
@@ -75,11 +73,11 @@ if (!transitioning) switch (global.battlestate) {
 		global.msg[0] += string("                     PAGE {0}", page + 1)
 		
 		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writer)
+		writer.confirmable = false
 	break
 	
 	case BattleState.Victory:
-		global.instawrite = false
-		global.canconfirmtext = false
 		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writer)
+		writer.confirmable = false
 	break
 }

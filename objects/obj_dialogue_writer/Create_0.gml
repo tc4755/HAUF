@@ -3,8 +3,11 @@ for (var i = 0; i < array_length(global.msg); i++)
 	msgs[i] = global.msg[i]
 
 instant = global.instawrite
-confirmable = global.canconfirmtext
-skippable = global.canskiptext
+confirmable = true
+skippable = true
+
+global.instawrite = false
+
 auto = 0
 
 tx = 0

@@ -15,8 +15,6 @@ battle_box_centersoul()
 
 
 global.typer = TyperID.SpeechBubble
-global.canconfirmtext = true
-global.instawrite = false
 
 global.msg = [".^1.^1."]
 if (justacted and lastaction == 1)
