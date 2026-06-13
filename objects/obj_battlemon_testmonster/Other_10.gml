@@ -15,9 +15,9 @@ switch (lastaction) {
 		global.msg = ["* You worship the TestMonster.^1&* It blushes."]
 		spareable = true
 		image_blend = merge_colour(image_blend, #ffbbd4, 0.2)
-		global.flavortext = string("* TestMonster " + string(myid + 1) + " is too flattered&  to continue fighting.")
+		global.flavortext = $"* TestMonster {myid} is too flattered&  to continue fighting."
 		if (hp < maxhp) {
-			global.flavortext = "* TestMonster " + string(myid + 1) + " is too confused&  to continue fighting."
+			global.flavortext = $"* TestMonster {myid} is too confused&  to continue fighting."
 			confused = true
 		}
 	break

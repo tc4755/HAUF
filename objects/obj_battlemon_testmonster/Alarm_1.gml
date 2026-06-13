@@ -8,7 +8,7 @@ if (spared and confused) {
 	hspeed = -((room_width / 2) - x) / 15
 	gravity = 2
 
-	global.flavortext = "* TestMonster " + string(myid + 1) + " jumped away."
+	global.flavortext = $"* TestMonster {myid} jumped away."
 	confused = false
 }
 

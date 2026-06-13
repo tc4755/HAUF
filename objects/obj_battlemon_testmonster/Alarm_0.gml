@@ -2,13 +2,7 @@
 
 event_inherited()
 
-if (dead)
-	global.flavortext = string($"* TestMonster {myid} has low HP.^2&* Of course it would^1. It's dead.")
-
 if (away or global.awaymonsters >= global.monamount) exit
-
-if (lowhp)
-	global.flavortext = string("* TestMonster {0} has low HP.", myid)
 
 battle_boxsize_general(264, 180)
 battle_box_centersoul()
