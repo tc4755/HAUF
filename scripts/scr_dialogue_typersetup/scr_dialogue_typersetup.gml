@@ -1,7 +1,8 @@
 enum TyperID {
+	Overworld,
+	Story,
 	BattleFlavor,
 	BattleMenu,
-	Overworld,
 	Large,
 	SpeechBubble
 }
@@ -24,6 +25,14 @@ function dialogue_typersetup(_typer) {
 			spacingx = 8
 			spacingy = 18
 			sounds = [snd_talk_generic]
+		break
+		
+		case TyperID.Story:
+			font = fnt_overworld
+			spacingx = 9
+			spacingy = 18
+			sounds = [snd_talk_click]
+			typespeed = 2
 		break
 		
 		case TyperID.BattleFlavor:

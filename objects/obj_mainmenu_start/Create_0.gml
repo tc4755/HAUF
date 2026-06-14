@@ -1,9 +1,3 @@
-if (!file_exists(global.currentsave)) {
-	instance_destroy()
-	instance_create_depth(0, 0, depth, obj_mainmenu_naming)
-	exit
-}
-
 var sv = save_get()
 data = {
 	name : sv.stat.name,

@@ -13,9 +13,11 @@ while (skips > 0) {
 			if (char != "0") {// and skips == 1) {
 				delay = real(char) * 10
 			}
+			usetalksound = false
 		break
 	
 		case "\\":
+			usetalksound = false
 			switch (string_char_at(msg, ++progress)) {
 				// color
 				case "c":
@@ -65,7 +67,6 @@ while (skips > 0) {
 				case "s":
 					var sound = global.textsfx[$ string_copy(msg, ++progress, 2)] ?? noone
 					audio_play_sound(sound, 1, false)
-					usetalksound = false
 					progress++
 				break
 				

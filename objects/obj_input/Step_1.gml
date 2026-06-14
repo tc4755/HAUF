@@ -22,7 +22,7 @@ if (!global.paused) {
 }
 
 if (keyboard_check(vk_escape)) {
-	if (room == room_startmenu and !instance_exists(obj_mainmenu_config))
+	if (room == room_start_menu and !instance_exists(obj_mainmenu_config))
 		quittimer = 20
 	
 	if (instance_exists(obj_debugger) and obj_debugger.open)
