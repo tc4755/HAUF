@@ -1,3 +1,5 @@
+if (!visible) exit
+
 if (instance_exists(writer)) {
 	
 	if (fade_velocity != 0) {
@@ -7,8 +9,12 @@ if (instance_exists(writer)) {
 		if (fade_alpha >= 1) {
 			fade_velocity = -fade_speed
 			with (writer) event_user(0)
-			if (frame < image_number)
+			// frame advance
+			if (frame <= image_number) {
 				frame++
+				if (frame == image_number)
+					alarm[1] = 150
+			}
 		
 		// on fade out finish
 		} else if (fade_velocity < 0 and fade_alpha <= 0) {
@@ -26,6 +32,11 @@ if (audio_exists(music)) {
 	audio_sound_gain(music, music_volume)
 }
 
-if (obj_input.confirm) {
+if (y >= 230) {
+	y = 230
+	vspeed = 0
+}
+
+if (obj_input.confirm or !instance_exists(writer)) {
 	event_user(0)
 }

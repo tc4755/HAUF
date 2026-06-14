@@ -1,6 +1,6 @@
 dialogue_choicerpreset_yesno()
 mymsg = [
-	"* (I want to show you something^1.)&* Ribbit.",
+	"* (I want to show you something.^1)&* Ribbit.",
 	"* (Fight the frog?)^1\\?\n\n         Yes         No"
 ]
 
@@ -26,7 +26,7 @@ interact_chain = function() {
 				},
 				{
 					action : function() {
-						global.msg = ["* (Sorry^1, I forgot to show up^1.)\n* Ribbit."]
+						global.msg = ["* (Sorry,^1 I forgot to show up.^1)\n* Ribbit."]
 					},
 					dialogue : true
 				},
