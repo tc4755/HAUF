@@ -4,7 +4,8 @@ if (!active) exit
 	draw_sprite(spr_flowey, 0, 80, 200)
 	draw_set_font(fnt_overworld)
 	draw_set_colour(c_gray)
-	draw_text(100, 170, "\"Face the sun\n and Die.\"")
+	draw_text_transformed(100, 162, "(Pro Tip)", 0.5, 0.5, 0)
+	draw_text(100, 170, "Face the sun and\nrun into the\nfriendliness pellets")
 #endregion
 
 #region draw save data
