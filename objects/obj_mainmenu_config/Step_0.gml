@@ -71,6 +71,7 @@ if (menui == -1 and obj_input.confirm) or (obj_input.cancel) {
 		instance_destroy()
 		with (obj_mainmenu_start) active = true
 		with (obj_mainmenu_naming) active = true
+		with (obj_mainmenu_instruction) active = true
 	} else {
 		current_menu = ""
 		current_menuarray = menu_root

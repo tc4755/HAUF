@@ -72,9 +72,10 @@ switch (stage) {
 			if (cursor[0] < 54) {
 				name = string_copy(name, 1, 5) + chars[cursor[0]]
 			} else if (cursor[0] == 56) {
-				if (instance_exists(obj_mainmenu_start)) {
+				if (instance_exists(obj_mainmenu_start) or instance_exists(obj_mainmenu_instruction)) {
 					instance_destroy()
-					obj_mainmenu_start.active = true
+					with (obj_mainmenu_start) active = true
+					with (obj_mainmenu_instruction) active = true
 				} else {
 					game_end()
 				}

@@ -146,6 +146,7 @@
     {"id":{"name":"obj_loader","path":"objects/obj_loader/obj_loader.yy",},},
     {"id":{"name":"obj_mainchara","path":"objects/obj_mainchara/obj_mainchara.yy",},},
     {"id":{"name":"obj_mainmenu_config","path":"objects/obj_mainmenu_config/obj_mainmenu_config.yy",},},
+    {"id":{"name":"obj_mainmenu_instruction","path":"objects/obj_mainmenu_instruction/obj_mainmenu_instruction.yy",},},
     {"id":{"name":"obj_mainmenu_naming","path":"objects/obj_mainmenu_naming/obj_mainmenu_naming.yy",},},
     {"id":{"name":"obj_mainmenu_start","path":"objects/obj_mainmenu_start/obj_mainmenu_start.yy",},},
     {"id":{"name":"obj_mainmenu_titlescreen","path":"objects/obj_mainmenu_titlescreen/obj_mainmenu_titlescreen.yy",},},

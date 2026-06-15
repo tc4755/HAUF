@@ -102,6 +102,7 @@
     {"name":"obj_dialogue_goldview","order":3,"path":"objects/obj_dialogue_goldview/obj_dialogue_goldview.yy",},
     {"name":"obj_mainchara","order":1,"path":"objects/obj_mainchara/obj_mainchara.yy",},
     {"name":"obj_mainmenu_config","order":1,"path":"objects/obj_mainmenu_config/obj_mainmenu_config.yy",},
+    {"name":"obj_mainmenu_instruction","order":6,"path":"objects/obj_mainmenu_instruction/obj_mainmenu_instruction.yy",},
     {"name":"obj_mainmenu_naming","order":2,"path":"objects/obj_mainmenu_naming/obj_mainmenu_naming.yy",},
     {"name":"obj_mainmenu_start","order":3,"path":"objects/obj_mainmenu_start/obj_mainmenu_start.yy",},
     {"name":"obj_mainmenu_titlescreen","order":5,"path":"objects/obj_mainmenu_titlescreen/obj_mainmenu_titlescreen.yy",},
