@@ -4,7 +4,10 @@ justacted = true
 
 switch (lastaction) {
 	case 0:
-		global.msg = ["* TESTMONSTER - ATK 0 DEF 5&* Check description."]
+		global.msg = [
+			"* TESTMONSTER - ATK 0 DEF 5\n* Despite the alphabetic nature\n  of monster identification...",
+			"* ...^1this one likes to use\n  numbers whenever possible."
+		]
 	break
 		
 	case 1:

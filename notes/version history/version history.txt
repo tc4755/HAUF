@@ -57,3 +57,5 @@
 			- add a shut up command to debugger
 			- fix bug letting you select empty slots in item menu
 			- fix flee animation stopping midway
+			- make the No button in naming screen actually work
+			- NEXT exp display is ut accurate now

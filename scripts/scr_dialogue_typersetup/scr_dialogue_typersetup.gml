@@ -39,7 +39,7 @@ function dialogue_typersetup(_typer) {
 			font = fnt_large
 			shake = 0.5005
 			spacingx = 16
-			spacingy = 36
+			spacingy = 32
 			sounds = [snd_talk_click]
 		break
 		case TyperID.BattleMenu:
