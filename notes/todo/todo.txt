@@ -1,5 +1,4 @@
 ## additions
-- add the screen where it tells you how to play on first launch
 - game over music
 - main menu music
 	- should play variable level in obj_mainmenu_start

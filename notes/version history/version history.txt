@@ -53,3 +53,5 @@
 			- intro story sequence and "PRESS Z OR ENTER" screen
 			- add instructions
 			- flowey diorama
+		- 0.0.3.1
+			- add a shut up command to debugger

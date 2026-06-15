@@ -11,7 +11,8 @@ switch (command) {
 List of commands:
   clear - Clear the console output
   owroom - Go back to overworld room
-
+  shutup - Stop all music and sounds  
+  
   battle - Trigger a battle
   quickbattle - Trigger a quick encounter
   battle_spareall - Spare all monsters in battle
@@ -28,6 +29,11 @@ Press Esc or F7 to exit the console."
 	case "owroom":
 		room_goto(global.owroom)
 		output += "Went to room"
+	break
+	
+	case "shutup":
+		audio_stop_all()
+		output += "Stopped all audio"
 	break
 	
 	case "battle":
