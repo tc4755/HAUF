@@ -11,8 +11,14 @@ battle_box_centersoul()
 global.typer = TyperID.SpeechBubble
 
 global.msg = [".^1.^1."]
-if (justacted and lastaction == 1)
-	global.msg = ["My Id\nIs " + string(myid)]
+if (justacted) switch (lastaction) {
+	case 0:
+		global.msg = ["That's\ntrue."]
+	break
+	case 1:
+		global.msg = ["My Id\nIs " + string(myid)]
+	break
+}
 
 var blcon_x = x + (sprite_width / 2) - 10
 var blcon_y = y - sprite_height + 10
