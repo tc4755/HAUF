@@ -116,6 +116,8 @@ if (state == MenuState.Save and savemenu) {
 	var vx = camera_get_view_x(view_camera[0])
 	var vy = camera_get_view_y(view_camera[0])
 	
+	draw_set_font(fnt_overworld)
+	
 	draw_set_colour(c_white)
 	draw_rectangle(vx + 54, vy + 59, vx + 265, vy + 145, false)
 	draw_set_colour(c_black)
