@@ -100,7 +100,7 @@ switch (stage) {
 		
 		if (obj_input.confirm) {
 			if (cursor[1] == 0)
-				stage = 1
+				stage = 0
 			else if (cursor[1] == 1) {
 				save_new(name)
 			}
