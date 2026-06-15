@@ -4,3 +4,5 @@ with (obj_music) {
 	if (audio_exists(mus))
 		audio_resume_sound(mus)
 }
+
+global.battlestate = BattleState.Outside

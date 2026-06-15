@@ -14,15 +14,17 @@ function battle_start(_encounter) {
  */
 function battle_end(fadeslowly = false) {
 	with (obj_battle_controller) audio_stop_sound(music)
-    with (instance_create_depth(0, 0, -999999, obj_roomfade)) {
-        targetroom = global.owroom
-        if (!fadeslowly) {
-            speed_fadein = 1
-            delay = 1
-        }
-    }
+	
+	if (!instance_exists(obj_roomfade)) {
+	    with (instance_create_depth(0, 0, -999999, obj_roomfade)) {
+	        targetroom = global.owroom
+	        if (!fadeslowly) {
+	            speed_fadein = 1
+	            delay = 1
+	        }
+	    }
+	}
     
-	global.battlestate = BattleState.Outside
 	global.typer = TyperID.Overworld
 	
 	global.interacting = false
