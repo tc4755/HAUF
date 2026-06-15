@@ -25,8 +25,10 @@ if (keyboard_check(vk_escape)) {
 	if (room == room_start_menu and !instance_exists(obj_mainmenu_config))
 		quittimer = 20
 	
-	if (instance_exists(obj_debugger) and obj_debugger.open)
+	if (instance_exists(obj_debugger) and obj_debugger.open) {
 		quittimer = -1
+		keyboard_key_release(vk_escape)
+	}
 	
 	if (quittimer < 20)
 		quittimer++

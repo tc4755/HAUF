@@ -59,3 +59,7 @@
 			- fix flee animation stopping midway
 			- make the No button in naming screen actually work
 			- NEXT exp display is ut accurate now
+			- fixed line height for battle flavor text and dialogue
+			- change testmonster's check desc
+			- make it easier to exit debugger when pressing esc would instantly
+			  close the game
