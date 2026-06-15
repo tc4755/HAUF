@@ -126,6 +126,7 @@ switch (global.battlestate) {
 				choices[maxpage][i] = true
 			}
 			event_user(1)
+			event_user(2)
 			event_user(0)
 		}
 		if (obj_input.cancel) {

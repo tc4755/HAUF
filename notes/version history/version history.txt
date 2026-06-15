@@ -55,3 +55,4 @@
 			- flowey diorama
 		- 0.0.3.1
 			- add a shut up command to debugger
+			- fix bug letting you select empty slots in item menu
