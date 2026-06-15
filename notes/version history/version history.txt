@@ -51,3 +51,5 @@
 			- fixed bug where you could skip the battle flavor text, leading to weird
 			  behavior
 			- intro story sequence and "PRESS Z OR ENTER" screen
+			- add instructions
+			- flowey diorama

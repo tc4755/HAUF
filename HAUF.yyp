@@ -273,6 +273,7 @@
     {"id":{"name":"spr_door","path":"sprites/spr_door/spr_door.yy",},},
     {"id":{"name":"spr_exc","path":"sprites/spr_exc/spr_exc.yy",},},
     {"id":{"name":"spr_face_T0","path":"sprites/spr_face_T0/spr_face_T0.yy",},},
+    {"id":{"name":"spr_flowey","path":"sprites/spr_flowey/spr_flowey.yy",},},
     {"id":{"name":"spr_heartbullet","path":"sprites/spr_heartbullet/spr_heartbullet.yy",},},
     {"id":{"name":"spr_maincharad","path":"sprites/spr_maincharad/spr_maincharad.yy",},},
     {"id":{"name":"spr_maincharal","path":"sprites/spr_maincharal/spr_maincharal.yy",},},
