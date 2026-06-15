@@ -88,7 +88,7 @@ if (state != MenuState.None and state != MenuState.Save) {
 			draw_text(valuex, vy + 120, string("EXP: {0}", global.save.stat.xp))
 			
 			if (global.save.stat.lv < 20)
-				draw_text(valuex, vy + 136, string("NEXT: {0}", global.lvexp[global.save.stat.lv + 1]))
+				draw_text(valuex, vy + 136, string("NEXT: {0}", global.lvexp[global.save.stat.lv + 1] - global.save.stat.xp))
 			
 			if (global.save.battlemoral.kills > 20)
 				draw_text(valuex, vy + 202, string("KILLS: {0}", global.save.battlemoral.kills))
