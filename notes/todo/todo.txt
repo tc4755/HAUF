@@ -1,7 +1,7 @@
 ## additions
 - game over music
 - main menu music
-	- should play variable level in obj_mainmenu_start
+	- should play at a variable level in obj_mainmenu_start
 	- and play the low-level music in obj_mainmenu_firsttime
 	- this never plays in settings menu
 	- when you exit settings menu, the music resets
@@ -27,3 +27,4 @@
 - two shopkeepers at once
 - karma
 - green and purple soul, redo blue soul
+- slippery tile
