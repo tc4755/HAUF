@@ -23,11 +23,6 @@ switch (state) {
 	break
 	
 	case MenuState.Main:
-		if (obj_input.menu or obj_input.cancel) {
-			state = MenuState.None
-			global.interacting = false
-		}
-		
 		if (obj_input.confirm) {
 			switch (menui[0]) {
 				case 0:
@@ -48,6 +43,14 @@ switch (state) {
 						audio_play_sound(snd_select, 1, false)
 					}
 				break
+			}
+		}
+		if (obj_input.menu or obj_input.cancel) {
+			if (state == MenuState.Main) {
+				state = MenuState.None
+				global.interacting = false
+			} else {
+				state = MenuState.Main
 			}
 		}
 		
