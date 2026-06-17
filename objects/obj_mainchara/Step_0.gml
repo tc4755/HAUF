@@ -12,6 +12,17 @@ if (!global.interacting) {
 				allow = false
 				facing = Facing.Right
 				canface = false
+				if (place_meeting(x - modspeed, y, collisions)) {
+					var push = !place_meeting(x + modspeed, y, collisions)
+					if (place_meeting(x + modspeed, y, collisions))
+						push = false
+					if (place_meeting(x + modspeed, y, [obj_solid_ddownleft, obj_solid_dupleft]))
+						push = false
+					if (push) {
+						x += modspeed
+						image_index = 1
+					}
+				}
 			} else if (dirx == 1 and place_meeting(x + modspeed, y, [obj_solid_ddownleft, obj_solid_dupleft])) {
 				allow = false
 			} else if (dirx == -1 and place_meeting(x - modspeed, y, [obj_solid_ddownright, obj_solid_dupright])) {
