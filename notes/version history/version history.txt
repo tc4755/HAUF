@@ -72,3 +72,4 @@
 	
 	- 0.0.3.2
 		- fixed pressing Z and X in the cell menu causing punch card
+		- change default shake style to diagonal
