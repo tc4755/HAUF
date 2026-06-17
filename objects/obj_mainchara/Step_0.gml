@@ -1,3 +1,6 @@
+if (global.feature.facingdelay)
+	sprite_index = facingsprite[facing]
+
 if (!global.interacting) {
 	if (canmove and (dirx != 0 or diry != 0)) {
 		var canface = true

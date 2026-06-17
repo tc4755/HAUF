@@ -66,3 +66,4 @@
 			  close the game
 			- fix bug that let you move in menu by pressing Z and X at the same time
 			- add sticky wall pushing for extra accuracy
+			- add facing sprite delay to global.feature

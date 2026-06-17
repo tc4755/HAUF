@@ -9,6 +9,7 @@ global.feature = {
 	stickynpcs : true,		// true = unable to slide against npcs. false = npcs collide like walls
 	stickywalls: true,		// true = unable to slide against walls in some scenarios
 	rightframe : true,		// true = right walking animation will start at different frame
+	facingdelay: true,		// true = facing sprite changes happen after 1 frame. false = it's instant
 	
 	// misc undertale accuracy
 	battle_menu_overlap : true	// true = when switching battle menu, previous menu will show for a single frame

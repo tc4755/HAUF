@@ -1,6 +1,7 @@
 depth = -y
 
-sprite_index = facingsprite[facing]
+if (!global.feature.facingdelay)
+	sprite_index = facingsprite[facing]
 
 var oldmoving = moving
 moving = x != xprevious or y != yprevious
