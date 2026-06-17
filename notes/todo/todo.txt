@@ -7,11 +7,7 @@
 	- when you exit settings menu, the music resets
 
 ## bugs
-- when holding up and right against the corner of two walls,
-  then holding down during that
-	- you should move down 2 steps, then move up a single step when released
-	  (so you're 1 step away from the wall)
-	- just read my mto bug report that says the same thing
+
 
 ## things i should improve
 - random encounter system
