@@ -67,3 +67,5 @@
 		- fix bug that let you move in menu by pressing Z and X at the same time
 		- add sticky wall pushing for extra accuracy
 		- add facing sprite delay to global.feature
+		- fix: when moving up into a wall while walking into an npc that's left or
+		  right to you, and trying to frisk dance, you now look down instead of up

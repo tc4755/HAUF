@@ -108,7 +108,6 @@ if (!global.interacting) {
 			} else {
 				var friskdancing = canfriskdance and obj_input.up and obj_input.down
 				if (friskdancing and !place_meeting(x, y + (oldspeed), collisions)) {
-					alarm[0] = 1
 					diry = 1
 					facing = Facing.Down
 					y += oldspeed
