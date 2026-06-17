@@ -6,6 +6,8 @@
 	- this never plays in settings menu
 	- when you exit settings menu, the music resets
 
+- speed up encounter after flee, they will use the same enemies
+
 ## bugs
 
 
