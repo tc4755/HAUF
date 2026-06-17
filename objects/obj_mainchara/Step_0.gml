@@ -15,7 +15,7 @@ if (!global.interacting) {
 				allow = false
 				facing = Facing.Right
 				canface = false
-				if (place_meeting(x - modspeed, y, collisions)) {
+				if (place_meeting(x - modspeed, y, array_concat(collisions, [obj_solid_ddownright, obj_solid_dupright]))) {
 					var push = !place_meeting(x + modspeed, y, collisions)
 					if (place_meeting(x + modspeed, y, collisions))
 						push = false
@@ -95,7 +95,7 @@ if (!global.interacting) {
 				allow = false
 				facing = Facing.Down
 				canface = false
-				if (!place_meeting(x, y - modspeed, collisions))
+				if (!place_meeting(x, y - modspeed, array_concat(collisions, [obj_solid_ddownright, obj_solid_ddownleft])))
 					canfriskdance = false
 			} else if (diry == 1 and place_meeting(x, y + modspeed, [obj_solid_dupright, obj_solid_dupleft])) {
 				allow = false
