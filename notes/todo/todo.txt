@@ -11,7 +11,7 @@
   then holding down during that
 	- you should move down 2 steps, then move up a single step when released
 	  (so you're 1 step away from the wall)
-	- just read my mto bug report with the same content
+	- just read my mto bug report that says the same thing
 
 ## things i should improve
 - random encounter system

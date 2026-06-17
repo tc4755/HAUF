@@ -79,9 +79,10 @@ if (!global.interacting) {
 			var canfriskdance = global.feature.friskdance
 			if (global.feature.stickywalls and obj_input.up and obj_input.down and place_meeting(x + (modspeed * dirx), y, collisions)) {
 				allow = false
-				canfriskdance = false
 				facing = Facing.Down
 				canface = false
+				if (!place_meeting(x, y - modspeed, collisions))
+					canfriskdance = false
 			} else if (diry == 1 and place_meeting(x, y + modspeed, [obj_solid_dupright, obj_solid_dupleft])) {
 				allow = false
 				canfriskdance = false
