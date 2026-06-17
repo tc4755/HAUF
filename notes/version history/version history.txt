@@ -69,3 +69,6 @@
 		- add facing sprite delay to global.feature
 		- fix: when moving up into a wall while walking into an npc that's left or
 		  right to you, and trying to frisk dance, you now look down instead of up
+	
+	- 0.0.3.2
+		- fixed pressing Z and X in the cell menu causing punch card

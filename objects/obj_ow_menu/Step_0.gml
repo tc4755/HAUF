@@ -153,7 +153,7 @@ switch (state) {
 			array_delete(global.save.cell, menui_cell, 1)
 			array_insert(global.save.cell, 0, cellitem)
 		}
-		if (obj_input.cancel)
+		else if (obj_input.cancel)
 			state = MenuState.Main
 		
 		if (obj_input.pressup and menui_cell > 0) {
