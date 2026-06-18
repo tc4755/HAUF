@@ -8,6 +8,9 @@
 
 - speed up encounter after flee, they will use the same enemies
 
+- add camera shake on just the x axis (like monster shuddering)
+- add window shake
+
 ## bugs
 
 

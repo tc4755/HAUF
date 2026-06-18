@@ -209,6 +209,7 @@
     {"id":{"name":"mus_onceuponatime","path":"sounds/mus_onceuponatime/mus_onceuponatime.yy",},},
     {"id":{"name":"mus_ruins","path":"sounds/mus_ruins/mus_ruins.yy",},},
     {"id":{"name":"mus_shop","path":"sounds/mus_shop/mus_shop.yy",},},
+    {"id":{"name":"snd_ballchime","path":"sounds/snd_ballchime/snd_ballchime.yy",},},
     {"id":{"name":"snd_battlestart","path":"sounds/snd_battlestart/snd_battlestart.yy",},},
     {"id":{"name":"snd_click","path":"sounds/snd_click/snd_click.yy",},},
     {"id":{"name":"snd_dimbox_open","path":"sounds/snd_dimbox_open/snd_dimbox_open.yy",},},

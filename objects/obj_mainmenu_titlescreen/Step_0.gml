@@ -6,3 +6,11 @@ if (obj_input.confirm) {
 	
 	instance_destroy()
 }
+
+if (!ball_played) {
+	if (keyboard_string == "ball") {
+		audio_play_sound(snd_ballchime, 1, false)
+		ball_played = true
+	} else if (!string_starts_with("ball", keyboard_string))
+		keyboard_string = ""
+}
