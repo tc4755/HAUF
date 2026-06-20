@@ -75,3 +75,4 @@
 		- change default shake style to diagonal
 		- ball
 		- screenshot tip
+		- change screenshot naming
