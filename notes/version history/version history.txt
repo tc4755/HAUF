@@ -76,3 +76,4 @@
 		- ball
 		- screenshot tip
 		- change screenshot naming
+		- updated battle theme
