@@ -42,6 +42,7 @@ switch (global.battlestate) {
 		if (obj_input.cancel) {
 			global.battlestate = BattleState.Buttons
 			event_user(0)
+			transitioning = false
 			statejustchanged = true
 		}
 		event_user(1)
@@ -99,6 +100,7 @@ switch (global.battlestate) {
 		if (obj_input.cancel) {
 			global.battlestate = BattleState.ActMonSelect
 			doprevcursor = true
+			transitioning = false
 			statejustchanged = true
 		}
 		event_user(1)

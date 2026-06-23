@@ -77,3 +77,5 @@
 		- screenshot tip
 		- change screenshot naming
 		- updated battle theme
+		- fixed menu disappearing when quickly exiting act/fight menus with over 3
+		  monsters
