@@ -6,11 +6,11 @@ var usetalksound = true
 while (skips > 0) {
 	var oldprog = progress
 	var char = string_char_at(msg, ++progress)
-
+	show_debug_message(char)
 	switch (char) {
 		case "^": // delay
 			char = string_char_at(msg, ++progress)
-			if (char != "0") {// and skips == 1) {
+			if (char != "0") {
 				delay = real(char) * 10
 			}
 			usetalksound = false
@@ -83,9 +83,10 @@ while (skips > 0) {
 	
 		case "%": // skip
 			char = string_char_at(msg, ++progress)
-			if (char = "%")
+			if (char = "%") {
 				event_user(0)
-			else
+				exit
+			} else
 				skippable = !skippable
 		break
 	}
