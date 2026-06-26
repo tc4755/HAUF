@@ -6,7 +6,6 @@ var usetalksound = true
 while (skips > 0) {
 	var oldprog = progress
 	var char = string_char_at(msg, ++progress)
-	show_debug_message(char)
 	switch (char) {
 		case "^": // delay
 			char = string_char_at(msg, ++progress)

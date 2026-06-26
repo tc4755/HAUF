@@ -9,7 +9,7 @@ halfwidth = barwidth / 2
 barx = x
 bary = y
 
-if (!global.missed) {
+if (!global.missed and global.damage > 0) {
 	color = c_red
 	text = string(global.damage)
 	drawhpbar = true
