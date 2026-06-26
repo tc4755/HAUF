@@ -79,3 +79,4 @@
 		- updated battle theme
 		- fixed menu disappearing when quickly exiting act/fight menus with over 3
 		  monsters
+		- fixed shop messages being skippable when they shouldn't be

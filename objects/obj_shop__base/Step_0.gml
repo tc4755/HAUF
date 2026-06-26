@@ -8,6 +8,8 @@ switch (state) {
 			global.msg = [justentered ? dialogue.intro : dialogue.flavor]
 			global.typer = TyperID.Large
 			writer = instance_create_depth(58, 260, depth - 1, obj_dialogue_writer)
+			writer.skippable = false
+			writer.confirmable = false
 			statejustchanged = false
 		}
         
@@ -64,6 +66,8 @@ switch (state) {
 			global.msg = [dialogue[$ buycurrentflavor]]
 			global.typer = TyperID.Large
 			writer = instance_create_depth(460, 260, depth - 1, obj_dialogue_writer)
+			writer.skippable = false
+			writer.confirmable = false
 			statejustchanged = false
 		}
 		
@@ -147,6 +151,8 @@ switch (state) {
 			global.msg = [dialogue.talk_flavor]
 			global.typer = TyperID.Large
 			writer = instance_create_depth(460, 260, depth - 1, obj_dialogue_writer)
+			writer.skippable = false
+			writer.confirmable = false
 			statejustchanged = false
 		}
         
