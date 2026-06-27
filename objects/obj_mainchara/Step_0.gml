@@ -107,11 +107,23 @@ if (!global.interacting) {
 				y += modspeed * diry
 			} else {
 				var friskdancing = canfriskdance and obj_input.up and obj_input.down
-				if (friskdancing and !place_meeting(x, y + (oldspeed), collisions)) {
-					diry = 1
-					facing = Facing.Down
-					y += oldspeed
-					runtimer = oldruntimer
+				if (friskdancing) {
+					if (!place_meeting(x, y + (oldspeed), collisions)) {
+						diry = 1
+						facing = Facing.Down
+						y += oldspeed
+						runtimer = oldruntimer
+					} else {
+						var x_allow = !place_meeting(x + (modspeed * dirx), y, collisions)
+						if (dirx == 1 and place_meeting(x + modspeed, y, [obj_solid_ddownleft, obj_solid_dupleft]))
+							x_allow = false
+						else if (dirx == -1 and place_meeting(x - modspeed, y, [obj_solid_ddownright, obj_solid_dupright]))
+							x_allow = false
+						if (x_allow) {
+							x += modspeed * dirx
+							facing = 2 - dirx
+						}
+					}
 				} else {
 					runtimer = 0
 					modspeed = basespeed
