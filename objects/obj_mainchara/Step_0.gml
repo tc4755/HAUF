@@ -113,13 +113,13 @@ if (!global.interacting) {
 						facing = Facing.Down
 						y += oldspeed
 						runtimer = oldruntimer
-					} else {
+					} else {	// speed glitch
 						var x_allow = !place_meeting(x + (modspeed * dirx), y, collisions)
 						if (dirx == 1 and place_meeting(x + modspeed, y, [obj_solid_ddownleft, obj_solid_dupleft]))
 							x_allow = false
 						else if (dirx == -1 and place_meeting(x - modspeed, y, [obj_solid_ddownright, obj_solid_dupright]))
 							x_allow = false
-						if (x_allow) {
+						if (x_allow and !(obj_input.left and obj_input.right)) {
 							x += modspeed * dirx
 							facing = 2 - dirx
 						}
