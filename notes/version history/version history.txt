@@ -84,3 +84,5 @@
 		- make the game not crash when doing negative damage
 		- add speed glitch
 		- handle item out of range error
+		- demonstrate speed glitch in map
+		- add a sign object
