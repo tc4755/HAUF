@@ -83,3 +83,4 @@
 		- fix autoskip text tag
 		- make the game not crash when doing negative damage
 		- add speed glitch
+		- handle item out of range error

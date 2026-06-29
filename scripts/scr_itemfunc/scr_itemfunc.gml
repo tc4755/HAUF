@@ -23,7 +23,9 @@ function item_get_droppable(which) {
 
 
 function item_use(slot) {
-    var item = global.save.item[slot]
+	var item = -1
+	if (slot < array_length(global.save.item))
+   		item = global.save.item[slot]
     var dialogue = true
     var heal = 0
     var remove = true
@@ -68,7 +70,7 @@ function item_use(slot) {
         
         default:
             remove = false
-            global.msg = ["* Item mistake"]
+            global.msg = ["* If you are reading this,\n  I messed up somehow."]
 		break
     }
     
