@@ -82,7 +82,6 @@
 		- fixed shop messages being skippable when they shouldn't be
 		- fix autoskip text tag
 		- make the game not crash when doing negative damage
-		- add speed glitch
+		- add speed glitch and demonstrate it in map
 		- handle item out of range error
-		- demonstrate speed glitch in map
-		- add a sign object
+		- add generic sign npc
