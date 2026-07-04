@@ -13,6 +13,8 @@
 - add camera shake on just the x axis (like monster shuddering)
 - add window shake
 
+- make facing global
+
 ## bugs
 
 

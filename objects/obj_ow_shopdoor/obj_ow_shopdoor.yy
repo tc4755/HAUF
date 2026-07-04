@@ -30,6 +30,7 @@
   "physicsStartAwake":true,
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"targetroom","filters":[],"listItems":[],"multiselect":false,"name":"targetroom","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"markerid","filters":[],"listItems":[],"multiselect":false,"name":"markerid","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"S","varType":2,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
