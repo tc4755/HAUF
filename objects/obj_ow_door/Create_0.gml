@@ -7,6 +7,8 @@ interact_begin = function() {
 	
 	room_set_persistent(targetroom, false)
 	
+	global.markerid = markerid
+	
 	with (instance_create_depth(0, 0, -99999, obj_roomfade)) {
 		targetroom = other.targetroom
 		movechara = other.changepos

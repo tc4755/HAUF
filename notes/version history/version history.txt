@@ -70,7 +70,8 @@
 		- fix: when moving up into a wall while walking into an npc that's left or
 		  right to you, and trying to frisk dance, you now look down instead of up
 	
-	- 0.0.3.2
+- 0.0.4
+	- 0.0.4.0
 		- fixed pressing Z and X in the cell menu causing punch card
 		- change default shake style to diagonal
 		- ball
@@ -78,10 +79,11 @@
 		- change screenshot naming
 		- updated battle theme
 		- fixed menu disappearing when quickly exiting act/fight menus with over 3
-		  monsters
+		monsters
 		- fixed shop messages being skippable when they shouldn't be
 		- fix autoskip text tag
 		- make the game not crash when doing negative damage
 		- add speed glitch and demonstrate it in map
 		- handle item out of range error
 		- add generic sign npc
+		- position markers

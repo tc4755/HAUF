@@ -46,8 +46,9 @@ global.battlestate = BattleState.Outside
 global.invtime = 30
 	
 // overworld
-global.encounter = 0
+global.markerid = ""
 global.interacting = false
+global.encounter = 0
 	
 // config
 config_init()
