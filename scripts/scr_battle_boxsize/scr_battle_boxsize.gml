@@ -1,3 +1,6 @@
+/**
+ * Reset the box size.
+ */
 function battle_boxsize_reset() {
 	global.boxsize = {
 		x1 : 37,
@@ -55,7 +58,21 @@ function battle_boxsize_general(_width, _height, _x = (room_width / 2), _y = 384
 	}
 }
 
+/**
+ * Make the box fill the screen.
+ */
+function battle_boxsize_fill() {
+	global.boxsize = {
+		x1 : 0,
+		y1 : 0,
+		x2 : room_width - 1,
+		y2 : room_height - 1
+	}
+}
 
+/**
+ * Put the SOUL in the center of the box.
+ */
 function battle_box_centersoul() {
 	with (obj_battle_soul) {
 		x = (global.boxsize.x1 + global.boxsize.x2) / 2

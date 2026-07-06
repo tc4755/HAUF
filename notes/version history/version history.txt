@@ -87,3 +87,4 @@
 		- handle item out of range error
 		- add generic sign npc
 		- position markers
+		- boxsize fill function
