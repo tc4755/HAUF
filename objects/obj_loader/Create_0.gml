@@ -48,6 +48,9 @@ global.invtime = 30
 // overworld
 global.markerid = ""
 global.interacting = false
+
+global.facing = Facing.Down
+
 global.encounter = 0
 	
 // config

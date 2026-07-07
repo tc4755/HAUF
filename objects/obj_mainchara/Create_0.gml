@@ -22,7 +22,7 @@ if (!global.feature.stickynpcs)
 
 // other movement
 moving = false
-facing = Facing.Down
+facing = global.facing
 swimming = false
 
 // direction

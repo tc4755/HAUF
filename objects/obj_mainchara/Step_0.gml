@@ -187,3 +187,5 @@ if (!global.interacting) {
 	if (obj_input.confirm)
 		event_user(0)
 }
+
+global.facing = facing

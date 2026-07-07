@@ -88,3 +88,4 @@
 		- add generic sign npc
 		- position markers
 		- boxsize fill function
+		- make facing global
