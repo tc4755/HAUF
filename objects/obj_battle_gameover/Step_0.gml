@@ -8,4 +8,5 @@ if (stage >= 3 and obj_input.confirm and !instance_exists(obj_dialogue_writer)) 
 		speed_fadeout = 0.08
 		delay = 30
 	}
+	obj_music.fade = -0.02
 }
