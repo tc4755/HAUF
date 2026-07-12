@@ -90,3 +90,4 @@
 		- boxsize fill function
 		- make facing global
 		- game over music
+		- ut accuracy: make pressing up or down on won/fleeing screens play sounds

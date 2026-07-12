@@ -269,6 +269,8 @@ switch (global.battlestate) {
 			
 			event_user(0)
 		}
+		if (obj_input.pressup or obj_input.pressdown)
+			audio_play_sound(snd_menumove, 1, false)
 	break
 	
 	case BattleState.Victory:
@@ -289,6 +291,8 @@ switch (global.battlestate) {
 		if (won and obj_input.confirm and writer.done) {
 			battle_end()
 		}
+		if (obj_input.pressup or obj_input.pressdown)
+			audio_play_sound(snd_menumove, 1, false)
 	break
 	
 	case BattleState.GameOver:

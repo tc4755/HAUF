@@ -1,9 +1,5 @@
 ## additions
-- encounter stuff
-	- speed up encounter after flee, they will use the same enemies
-	- slow down encounter as population goes down
 
-- Replace dotumche with an actual dotumche. DotumChe Pixel is not real
 
 ## bugs
 
