@@ -139,5 +139,4 @@ current_keystring = input_getkeyname(vk_nokey)
 
 with (obj_music) {
 	if (audio_exists(mus)) audio_stop_sound(mus)
-	mus = audio_play_sound(mus_config, 2, true)
 }

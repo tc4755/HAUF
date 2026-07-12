@@ -213,7 +213,6 @@
     {"id":{"name":"scr_save","path":"scripts/scr_save/scr_save.yy",},},
     {"id":{"name":"scr_stats","path":"scripts/scr_stats/scr_stats.yy",},},
     {"id":{"name":"mus_battle0","path":"sounds/mus_battle0/mus_battle0.yy",},},
-    {"id":{"name":"mus_config","path":"sounds/mus_config/mus_config.yy",},},
     {"id":{"name":"mus_gameover","path":"sounds/mus_gameover/mus_gameover.yy",},},
     {"id":{"name":"mus_menu0","path":"sounds/mus_menu0/mus_menu0.yy",},},
     {"id":{"name":"mus_onceuponatime","path":"sounds/mus_onceuponatime/mus_onceuponatime.yy",},},
