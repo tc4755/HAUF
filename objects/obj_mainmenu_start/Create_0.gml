@@ -12,3 +12,5 @@ timetx = string("{0}:{1}", minute, second)
 
 active = true
 menui = 0
+
+mainmenu_music_main()

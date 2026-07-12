@@ -1,14 +1,9 @@
 ## additions
-- game over music
-- main menu music
-	- should play at a variable level in obj_mainmenu_start
-	- and play the low-level music in obj_mainmenu_firsttime
-	- allow separate music for settings menu
-	- when you exit settings menu, the music resets
-
 - encounter stuff
 	- speed up encounter after flee, they will use the same enemies
 	- slow down encounter as population goes down
+
+- Replace dotumche with an actual dotumche. DotumChe Pixel is not real
 
 ## bugs
 

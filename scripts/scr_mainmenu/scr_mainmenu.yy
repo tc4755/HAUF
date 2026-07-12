@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_mainmenu",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_mainmenu",
+  "parent":{
+    "name":"config",
+    "path":"folders/scripts/config.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

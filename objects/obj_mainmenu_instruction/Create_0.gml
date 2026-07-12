@@ -13,3 +13,5 @@ tips = [
 option = 0
 
 active = true
+
+mainmenu_music_main()

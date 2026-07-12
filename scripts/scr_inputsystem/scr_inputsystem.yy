@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_inputsystem",
   "parent":{
-    "name":"scripts",
-    "path":"folders/scripts.yy",
+    "name":"config",
+    "path":"folders/scripts/config.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

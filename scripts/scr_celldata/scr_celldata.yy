@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_celldata",
   "parent":{
-    "name":"scripts",
-    "path":"folders/scripts.yy",
+    "name":"game",
+    "path":"folders/scripts/game.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

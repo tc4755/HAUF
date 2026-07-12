@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_save",
   "parent":{
-    "name":"scripts",
-    "path":"folders/scripts.yy",
+    "name":"save",
+    "path":"folders/scripts/save.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

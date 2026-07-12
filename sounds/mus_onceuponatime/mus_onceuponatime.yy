@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"mus_onceuponatime",
   "parent":{
-    "name":"music",
-    "path":"folders/music.yy",
+    "name":"start",
+    "path":"folders/music/start.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
