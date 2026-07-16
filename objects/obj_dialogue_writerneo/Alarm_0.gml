@@ -23,7 +23,7 @@ while (skips > 0) {
 					offset_x = 0
 					face = noone
 				} else {
-					tx = 58 * ((global.battlestate != BattleState.Outside) + 1)
+					offset_x = 58 * ((global.battlestate != BattleState.Outside) + 1)
 					var facesprite = asset_get_index("spr_face_" + args[1])
 					if (facesprite != -1 and asset_get_type(facesprite) == asset_sprite)
 						face = asset_get_index("spr_face_" + args[1])

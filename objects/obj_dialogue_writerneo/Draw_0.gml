@@ -6,6 +6,10 @@ var vy = camera_get_view_y(view_camera[0])
 var text_x = x + offset_x
 var text_y = y + offset_y
 
+var b = (global.battlestate != BattleState.Outside) + 1
+if (face != noone)
+	draw_sprite_ext(face, done ? 0 : frame / 4, x + vx + (20 * b), y + vy + (24 * b), b, b, 0, c_white, 1)
+
 for (var i = 1; i <= progress; i++) {
 	var char = string_char_at(msg, i)
 	
