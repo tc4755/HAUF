@@ -39,3 +39,17 @@ function dialogue_drawicon(icon, myx, myy) {
 		
 	}
 }
+
+/**
+ *  Check for a tag at this point of the string. If there is one, it will return contents, otherwise return false.
+ */
+function dialogue_tagcheck(str, pos) {
+	if (string_char_at(str, pos) == "\\") {
+		pos += 1
+		var end_pos = string_pos_ext(";", str, pos)
+		
+		return string_copy(str, pos, end_pos - pos)
+	} else {
+		return false
+	}
+}

@@ -46,6 +46,7 @@
     {"name":"inst_33975E32","path":"rooms/room_ow_ruinstemp/room_ow_ruinstemp.yy",},
     {"name":"inst_2EAE1CA4","path":"rooms/room_ow_ruinstemp/room_ow_ruinstemp.yy",},
     {"name":"inst_32FB95A3","path":"rooms/room_ow_ruinstemp/room_ow_ruinstemp.yy",},
+    {"name":"inst_336AF299","path":"rooms/room_ow_ruinstemp/room_ow_ruinstemp.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -98,6 +99,7 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_ow_door","path":"objects/obj_ow_door/obj_ow_door.yy",},"propertyId":{"name":"markerid","path":"objects/obj_ow_door/obj_ow_door.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"A",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":1.0,"x":140.0,"y":100.0,},
         {"$GMRInstance":"v4","%Name":"inst_32FB95A3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_32FB95A3","objectId":{"name":"obj_ow_marker","path":"objects/obj_ow_marker/obj_ow_marker.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":160.0,"y":140.0,},
+        {"$GMRInstance":"v4","%Name":"inst_336AF299","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_336AF299","objectId":{"name":"obj_ownpc_sign","path":"objects/obj_ownpc_sign/obj_ownpc_sign.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":210.0,"y":270.0,},
       ],"layers":[],"name":"collision_1","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_ruins1room","path":"sprites/spr_ruins1room/spr_ruins1room.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

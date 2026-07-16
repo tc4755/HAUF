@@ -1,0 +1,52 @@
+var text_color = basecolor
+
+var vx = camera_get_view_x(view_camera[0])
+var vy = camera_get_view_y(view_camera[0])
+
+var text_x = x + offset_x
+var text_y = y + offset_y
+
+for (var i = 1; i <= progress; i++) {
+	var char = string_char_at(msg, i)
+	
+	// tag behavior
+	var tag = dialogue_tagcheck(msg, i)
+	if (tag != false) {
+		i += string_length(tag) + 1
+		var args = string_split(tag, " ")
+		
+		switch (args[0]) {
+			case "clr":
+				text_color = global.textcolor[$ args[1]] ?? basecolor
+			break
+		}
+	}
+	// normal character behavior
+	else switch (char) {
+		case "\n":
+		case "&":
+			text_x = x + offset_x
+			text_y += spacingy
+		break
+		
+		case "^":
+			i++
+		break
+		
+		default:
+			var ch_x = round(random(shake)) - shake / 2
+			var ch_y = round(random(shake)) - shake / 2
+			
+			if (wave != 0) {
+				var wavedir = (i + frame) * wavespeed
+				ch_x += lengthdir_x(wave, wavedir)
+				ch_y += lengthdir_y(wave, wavedir)
+			}
+			
+			draw_set_colour(text_color)
+			draw_set_font(font)
+			draw_text_transformed(text_x + vx + ch_x, text_y + vy + ch_y, char, 1, 1, 0)
+			
+			text_x += spacingx
+	}
+}

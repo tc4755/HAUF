@@ -79,7 +79,7 @@
 		- change screenshot naming
 		- updated battle theme
 		- fixed menu disappearing when quickly exiting act/fight menus with over 3
-		monsters
+		  monsters
 		- fixed shop messages being skippable when they shouldn't be
 		- fix autoskip text tag
 		- make the game not crash when doing negative damage
