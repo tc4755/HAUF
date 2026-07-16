@@ -1,16 +1,15 @@
-/// @desc text confirm
-
-msgid++
+msg_no++
 progress = 0
 
-if (msgid >= array_length(msgs))
+if (msg_no >= array_length(msg_txt))
 	instance_destroy()
 else {
-	frame = 0
 	progress = 0
 	done = false
-	msg = msgs[msgid]
+	msg = msg_txt[msg_no]
+	
 	skips = 1
+	frame = 0
+	
 	alarm[0] = typespeed
-	alarm[1] = auto
 }

@@ -1,46 +1,38 @@
-msgid = 0
-for (var i = 0; i < array_length(global.msg); i++)
-	msgs[i] = global.msg[i]
+// basic
+msg_txt = variable_clone(global.msg) // array of message text
+msg_no = 0	// current message number
 
-instant = global.instawrite
+// typing behavior
+instant = global.instawrite // instantly show the first message?
 confirmable = true
 skippable = true
 
 global.instawrite = false
 
-auto = 0
-
-tx = 0
-ty = 0
-
+// typer basics
 typer = global.typer
+face = noone // faceplate. if noone, don't show one
 
-face = noone
+offset_x = 0 // text offset, on top of x and y
+offset_y = 0
 
-shake = 0
-wave = 0
+// typer styling
+spacing_x = 8	// monospace spacing
+spacing_y = 18
 
-typespeed = 1
-skips = 1
+dialogue_typersetup(typer) // get other variables
 
-spacingx = 8
-spacingy = 18
-sounds = []
+// other
+skips = 1 // how many letters to type over in one alarm
+frame = 0 // frame timer for waving animation, etc
 
-frame = 0
+// prepare
+progress = 0			// how many characters have been typed so far
+done = false			// is the message finished typing?
+msg = msg_txt[msg_no]	// current message text
+alarm[0] = typespeed	// now, start typing
 
-dialogue_typersetup(typer)
-textcolor = basecolor
-
-if (!instant) {
-	progress = 0
-	done = false
-	msg = msgs[msgid]
-	alarm[0] = typespeed
-} else {
-	msg = msgs[msgid]
+if (instant) {
 	progress = string_length(msg)
 	done = true
 }
-
-alarm[2] = 1

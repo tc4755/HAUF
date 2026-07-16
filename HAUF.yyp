@@ -145,7 +145,6 @@
     {"id":{"name":"obj_dialogue_choicer","path":"objects/obj_dialogue_choicer/obj_dialogue_choicer.yy",},},
     {"id":{"name":"obj_dialogue_goldview","path":"objects/obj_dialogue_goldview/obj_dialogue_goldview.yy",},},
     {"id":{"name":"obj_dialogue_writer","path":"objects/obj_dialogue_writer/obj_dialogue_writer.yy",},},
-    {"id":{"name":"obj_dialogue_writerneo","path":"objects/obj_dialogue_writerneo/obj_dialogue_writerneo.yy",},},
     {"id":{"name":"obj_encounter_test","path":"objects/obj_encounter_test/obj_encounter_test.yy",},},
     {"id":{"name":"obj_input","path":"objects/obj_input/obj_input.yy",},},
     {"id":{"name":"obj_loader","path":"objects/obj_loader/obj_loader.yy",},},

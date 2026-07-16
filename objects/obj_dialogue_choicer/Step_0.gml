@@ -29,6 +29,6 @@ if (obj_input.confirm) {
 	obj_input.confirm = false
 	global.choice = choice
 	instance_destroy()
-	instance_destroy(obj_dialogue_writerneo)
-	instance_destroy(obj_dialogue_writerneo)
+	instance_destroy(obj_dialogue_writer)
+	instance_destroy(obj_dialogue_writer)
 }
