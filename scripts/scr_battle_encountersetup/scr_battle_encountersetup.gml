@@ -10,7 +10,7 @@ function battle_encountersetup() {
 	
 	switch (global.encounterid) {
 		case EncounterID.NobodyCame:
-			global.wintext = "\\TOW* But nobody came."
+			global.wintext = "\\typer OW;* But nobody came."
 		break
 		
 		case EncounterID.TestEncounter:

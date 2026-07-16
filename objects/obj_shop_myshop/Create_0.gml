@@ -30,16 +30,16 @@ talkdata = [
 	{
 		label : "Say hello",
 		msg : [
-			"\\SS* Welcome to senusland!",
-			"\\SD* Not saying you're welcome or\n  anything."
+			"\\shop_emo S;* Welcome to senusland!",
+			"\\shop_emo D;* Not saying you're welcome or\n  anything."
 		]
 	},
 	{
 		label : "Say hello (PROBABLY NEW)",
 		labelcolor : c_yellow,
 		msg : [
-			"\\SS* Welcome to senusland!",
-			"\\SD* Not saying you're welcome or\n  anything."
+			"\\shop_emo S;* Welcome to senusland!",
+			"\\shop_emo D;* Not saying you're welcome or\n  anything."
 		]
 	}
 ]

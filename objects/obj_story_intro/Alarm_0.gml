@@ -18,7 +18,7 @@ global.msg = [
 ]
 global.typer = TyperID.Story
 
-writer = instance_create_depth(60, 160, depth - 1, obj_dialogue_writer)
+writer = instance_create_depth(60, 160, depth - 1, obj_dialogue_writerneo)
 with (writer) {
 	confirmable = false
 	skippable = false

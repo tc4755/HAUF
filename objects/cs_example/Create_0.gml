@@ -62,7 +62,7 @@ data = [
 			}
 			obj_camera.start_shake()
 			audio_play_sound(snd_screenshake, 1, false)
-			global.msg = ["\\FT0* I am very proud of your&  cutscene,^1 little one."]
+			global.msg = ["\\face T0;* I am very proud of your&  cutscene,^1 little one."]
 		},
 		delay : 1,
 		dialogue : true

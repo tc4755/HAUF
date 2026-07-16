@@ -6,7 +6,7 @@ interact_begin = function() {
 	interacting = true
 	
 	dialogue_choicerpreset_yesno()
-	global.msg = ["* Use the box?\n \n         Yes         No      \\? "]
+	global.msg = ["* Use the box?\n \n         Yes         No      \\choice; "]
 	dialoguebox = dialogue_create()
 	
 	dialoguei = 0

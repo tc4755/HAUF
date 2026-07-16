@@ -199,11 +199,11 @@ switch (global.battlestate) {
 			for (var i = 0; i < global.monamount; i++)
 				with (global.mon[i])
 					if (spareable and !away)
-						global.msg = ["\\c" + global.feature.sparecolor +  "   * Spare"]
+						global.msg = ["\\clr " + global.feature.sparecolor +  ";   * Spare"]
 			
 			if (global.canflee) {
 				choices[0][2] = true
-				global.msg[0] += "\\cW&   * Flee"
+				global.msg[0] += "\\clr W;&   * Flee"
 			}
 			event_user(0)
 		}

@@ -8,7 +8,7 @@ global.celldata = {
 	say_hi : {
 		name : "Say Hi to Terrel",
 		event : function() {
-			global.msg = [ "\\FT0* Hello" ]
+			global.msg = [ "\\face T0;* Hello" ]
 			with (obj_ow_menu) {
 				state = MenuState.Inactive
 				mywriter = dialogue_create()

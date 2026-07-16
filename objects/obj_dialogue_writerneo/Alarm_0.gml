@@ -31,10 +31,8 @@ while (skips > 0) {
 			break
 			
 			case "typer":
-				if (array_length(args) >= 1)
-					typer = global.typercode[$ args[1]] ?? 0
-				else
-					typer = 0
+				typer = global.typercode[$ args[1]] ?? 0
+				dialogue_typersetup(typer)
 			break
 			
 			case "sound":

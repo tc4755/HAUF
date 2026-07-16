@@ -9,7 +9,7 @@ interact_begin = function() {
 	dialoguei = 0
 	
 	dialogue_choicerpreset_yesno()
-	global.msg = ["* It says 'nothing.'^1&  Take a candy? \\?&         Yes         No"]
+	global.msg = ["* It says 'nothing.'^1&  Take a candy? \\choice;&         Yes         No"]
 	dialoguebox = dialogue_create()
 	
 	instance_create_depth(0, 0, dialoguebox.depth, obj_dialogue_goldview)

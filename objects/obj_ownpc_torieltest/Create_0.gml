@@ -7,7 +7,7 @@ interact_begin = function() {
 	global.interacting = true
 	interacting = true
 	
-	global.msg = ["\\FT0* Terrel from Underground"]
+	global.msg = ["\\face T0;* Terrel from Underground"]
 	dialoguebox = dialogue_create()
 	dialoguei++
 }

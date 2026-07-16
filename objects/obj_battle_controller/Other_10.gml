@@ -15,7 +15,7 @@ var wy = (global.boxsize.y1) + 15
 if (!transitioning) switch (global.battlestate) {
 	case BattleState.Buttons:
 		global.msg = [global.flavortext]
-		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writer)
+		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writerneo)
 		with (writer) {
 			skippable = false
 			confirmable = false
@@ -23,7 +23,7 @@ if (!transitioning) switch (global.battlestate) {
 	break
 	
 	case BattleState.Dialogue:
-		writer = instance_create_depth(wx, wy, -1000, obj_dialogue_writer)
+		writer = instance_create_depth(wx, wy, -1000, obj_dialogue_writerneo)
 	break
 	
 	case BattleState.FightMonSelect:
@@ -35,9 +35,9 @@ if (!transitioning) switch (global.battlestate) {
 				continue
 			}
 			if (global.mon[i].spareable)
-				global.msg[0] += "\\c" + global.feature.sparecolor
+				global.msg[0] += $"\\clr {global.feature.sparecolor};"
 			else
-				global.msg[0] += "\\cW"
+				global.msg[0] += "\\clr W;"
 			
 			var myname = global.mon[i].myname
 			if (instance_number(global.mon[i].object_index) > 1) {
@@ -55,7 +55,7 @@ if (!transitioning) switch (global.battlestate) {
 	case BattleState.Fleeing:
 		global.typer = TyperID.BattleMenu
 		global.instawrite = true
-		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writer)
+		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writerneo)
 		writer.confirmable = false
 	break
 	
@@ -72,12 +72,12 @@ if (!transitioning) switch (global.battlestate) {
 		global.msg[0] += string_repeat("&", 2 - string_count("&", global.msg[0]))
 		global.msg[0] += string("                     PAGE {0}", page + 1)
 		
-		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writer)
+		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writerneo)
 		writer.confirmable = false
 	break
 	
 	case BattleState.Victory:
-		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writer)
+		writer = instance_create_depth(wx, wy, depth - 1, obj_dialogue_writerneo)
 		writer.confirmable = false
 	break
 }
