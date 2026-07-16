@@ -8,8 +8,13 @@ while (skips > 0) {
 	if (tag != false) {
 		progress += string_length(tag) + 1
 		var args = string_split(tag, " ")
+		skips++
 		
 		switch (args[0]) {
+			case "":
+				skips--
+			break
+			
 			case "choice":
 				confirmable = false
 				progress = string_length(msg)

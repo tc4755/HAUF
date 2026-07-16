@@ -12,6 +12,7 @@ if (face != noone)
 
 for (var i = 1; i <= progress; i++) {
 	var char = string_char_at(msg, i)
+	var draw_char = ""
 	
 	// tag behavior
 	var tag = dialogue_tagcheck(msg, i)
@@ -20,6 +21,10 @@ for (var i = 1; i <= progress; i++) {
 		var args = string_split(tag, " ")
 		
 		switch (args[0]) {
+			case "":
+				draw_char = "\\"
+			break
+			
 			case "clr":
 				text_color = global.textcolor[$ args[1]] ?? basecolor
 			break
@@ -42,20 +47,24 @@ for (var i = 1; i <= progress; i++) {
 		break
 		
 		default:
-			var ch_x = round(random(shake)) - shake / 2
-			var ch_y = round(random(shake)) - shake / 2
-			
-			if (wave != 0) {
-				var wavedir = (i + frame) * wavespeed
-				ch_x += lengthdir_x(wave, wavedir)
-				ch_y += lengthdir_y(wave, wavedir)
-			}
-			
-			draw_set_colour(text_color)
-			draw_set_font(font)
-			draw_text_transformed(text_x + vx + ch_x, text_y + vy + ch_y, char, 1, 1, 0)
-			
-			text_x += spacingx
+			draw_char = char
+	}
+	
+	if (draw_char != "") {
+		var ch_x = round(random(shake)) - shake / 2
+		var ch_y = round(random(shake)) - shake / 2
+		
+		if (wave != 0) {
+			var wavedir = (i + frame) * wavespeed
+			ch_x += lengthdir_x(wave, wavedir)
+			ch_y += lengthdir_y(wave, wavedir)
+		}
+		
+		draw_set_colour(text_color)
+		draw_set_font(font)
+		draw_text_transformed(text_x + vx + ch_x, text_y + vy + ch_y, draw_char, 1, 1, 0)
+		
+		text_x += spacingx
 	}
 }
 
