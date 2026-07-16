@@ -58,3 +58,5 @@ for (var i = 1; i <= progress; i++) {
 			text_x += spacingx
 	}
 }
+
+frame++
