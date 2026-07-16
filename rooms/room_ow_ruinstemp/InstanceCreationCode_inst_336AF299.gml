@@ -1,3 +1,3 @@
 mymsg = [
-	"Testing \\;tags"
+	"Testing \\^;tags"
 ]

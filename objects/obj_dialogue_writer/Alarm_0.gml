@@ -12,6 +12,7 @@ while (skips > 0) {
 		
 		switch (args[0]) {
 			case "":
+			case "^":
 				skips--
 			break
 			

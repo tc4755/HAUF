@@ -25,6 +25,10 @@ for (var i = 1; i <= progress; i++) {
 				draw_char = "\\"
 			break
 			
+			case "^":
+				draw_char = "^"
+			break
+			
 			case "clr":
 				text_color = global.textcolor[$ args[1]] ?? basecolor
 			break
