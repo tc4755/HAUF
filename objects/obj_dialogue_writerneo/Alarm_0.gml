@@ -1,4 +1,5 @@
 var delay = typespeed // how much to wait for next blip
+var usetalksound = false
 
 while (skips > 0) {
 	var char = string_char_at(msg, ++progress)
@@ -48,19 +49,27 @@ while (skips > 0) {
 			break
 		}
 	}
-	
-	if (char == "^") {
+	else if (char == "^") {
 		char = string_char_at(msg, ++progress)
 		if (char != "0") {
 			delay = real(char) * 10
 		}
-		usetalksound = false
+	}
+	else {
+		usetalksound = true
 	}
 	
 	skips -= 1
 }
 skips = 1 // reset skips
 
+if (usetalksound) {
+	if (array_length(sounds) != 0 and string_char_at(msg, progress) != " ") {
+		for (var i = 0; i < array_length(sounds); i++)
+			audio_stop_sound(sounds[i])
+		audio_play_sound(sounds[irandom(array_length(sounds) - 1)], 1, false)
+	}
+}
 
 // move on to next blip, or finish typing
 if (progress >= string_length(msg))
