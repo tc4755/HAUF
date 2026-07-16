@@ -19,6 +19,10 @@ for (var i = 1; i <= progress; i++) {
 			case "clr":
 				text_color = global.textcolor[$ args[1]] ?? basecolor
 			break
+			
+			case "icon":
+				dialogue_drawicon(args[1], text_x + vx, text_y + vy)
+			break
 		}
 	}
 	// normal character behavior
