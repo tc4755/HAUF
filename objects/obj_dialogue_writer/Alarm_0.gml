@@ -2,7 +2,7 @@ var delay = typespeed // how much to wait for next blip
 var usetalksound = false
 
 // while loop, so i can advance through multiple characters per alarm
-while (skips > 0) {
+while (skips > 0 and progress < string_length(msg)) {
 	var char = string_char_at(msg, ++progress)
 	
 	var tag = dialogue_tagcheck(msg, progress)
@@ -64,6 +64,7 @@ while (skips > 0) {
 	}
 	else {
 		usetalksound = true
+		show_debug_message(char)
 	}
 	
 	skips -= 1
