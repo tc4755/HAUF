@@ -1,6 +1,7 @@
 var delay = typespeed // how much to wait for next blip
 var usetalksound = false
 
+// while loop, so i can advance through multiple characters per alarm
 while (skips > 0) {
 	var char = string_char_at(msg, ++progress)
 	

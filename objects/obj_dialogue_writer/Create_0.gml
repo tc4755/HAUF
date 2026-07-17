@@ -32,6 +32,9 @@ done = false			// is the message finished typing?
 msg = msg_txt[msg_no]	// current message text
 alarm[0] = typespeed	// now, start typing
 
+alarm[1] = global.autoconfirm
+global.autoconfirm = 0
+
 if (instant) {
 	progress = string_length(msg)
 	done = true

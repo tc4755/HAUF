@@ -20,6 +20,7 @@ global.paused = false
 // dialogue
 global.typer = TyperID.Overworld
 global.instawrite = false
+global.autoconfirm = 0
 	
 // stats
 global.maxitems = 8
