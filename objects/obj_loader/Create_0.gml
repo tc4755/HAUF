@@ -2,7 +2,7 @@ randomise()
 
 global.feature = {
 	wristband : true,		// C to skip dialogue
-	sparecolor : "Y",		// yellow by default
+	sparecolor : "yellow",	// yellow by default
 	
 	// undertale movement accuracy
 	friskdance : true,		// wall humping

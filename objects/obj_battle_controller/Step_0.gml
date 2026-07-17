@@ -203,7 +203,7 @@ switch (global.battlestate) {
 			
 			if (global.canflee) {
 				choices[0][2] = true
-				global.msg[0] += "\\clr W;&   * Flee"
+				global.msg[0] += "\\clr white;&   * Flee"
 			}
 			event_user(0)
 		}

@@ -64,7 +64,6 @@ while (skips > 0 and progress < string_length(msg)) {
 	}
 	else {
 		usetalksound = true
-		show_debug_message(char)
 	}
 	
 	skips -= 1

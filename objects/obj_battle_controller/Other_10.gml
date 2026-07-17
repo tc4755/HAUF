@@ -37,7 +37,7 @@ if (!transitioning) switch (global.battlestate) {
 			if (global.mon[i].spareable)
 				global.msg[0] += $"\\clr {global.feature.sparecolor};"
 			else
-				global.msg[0] += "\\clr W;"
+				global.msg[0] += "\\clr white;"
 			
 			var myname = global.mon[i].myname
 			if (instance_number(global.mon[i].object_index) > 1) {
