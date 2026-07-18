@@ -13,7 +13,7 @@ function dialogue_typersetup(_typer) {
 	sounds = []
 	typespeed = 1
 	shake = 0
-	wavespeed = 0
+	wavespeed = 10
 	wave = 0
 	
 	// set for each typer
@@ -58,7 +58,7 @@ function dialogue_typersetup(_typer) {
 		case TyperID.SpeechBubble:
 			font = fnt_dotumche
 			basecolor = c_black
-			wave = 1.5
+			wave = 1
 			wavespeed = 20
 			spacingx = 9
 			spacingy = 20

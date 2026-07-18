@@ -11,6 +11,7 @@ var text_y = y + offset_y
 // formatting
 var text_color = basecolor
 var _shake = shake
+var _wave = wave
 
 for (var i = 1; i <= progress; i++) {
 	var char = string_char_at(msg, i)
@@ -39,7 +40,14 @@ for (var i = 1; i <= progress; i++) {
 				if (array_length(args) > 1)
 					_shake = string_digits(args[1])
 				else
-					_shake = 0
+					_shake = shake
+			break
+			
+			case "wave":
+				if (array_length(args) > 1)
+					_wave = real(args[1])
+				else
+					_wave = wave
 			break
 			
 			case "icon":
@@ -67,10 +75,10 @@ for (var i = 1; i <= progress; i++) {
 		var ch_x = round(random(_shake)) - _shake / 2
 		var ch_y = round(random(_shake)) - _shake / 2
 		
-		if (wave != 0) {
-			var wavedir = (i + frame) * wavespeed
-			ch_x += lengthdir_x(wave, wavedir)
-			ch_y += lengthdir_y(wave, wavedir)
+		if (_wave != 0) {
+			var wavedir = (i * 30) + (frame * wavespeed)
+			ch_x += lengthdir_x(_wave, wavedir)
+			ch_y += lengthdir_y(_wave, wavedir)
 		}
 		
 		draw_set_colour(text_color)
