@@ -28,9 +28,11 @@ for (var i = 1; i <= progress; i++) {
 			case "":
 				draw_char = "\\"
 			break
-			
 			case "^":
 				draw_char = "^"
+			break
+			case "&":
+				draw_char = "&"
 			break
 			
 			case "clr":

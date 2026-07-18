@@ -14,6 +14,8 @@ while (skips > 0 and progress < string_length(msg)) {
 		switch (args[0]) {
 			case "":
 			case "^":
+			case "&":
+			case "icon":
 				skips--
 			break
 			
