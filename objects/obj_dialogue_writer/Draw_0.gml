@@ -1,14 +1,16 @@
-var text_color = basecolor
-
 var vx = camera_get_view_x(view_camera[0])
 var vy = camera_get_view_y(view_camera[0])
-
-var text_x = x + offset_x
-var text_y = y + offset_y
 
 var b = (global.battlestate != BattleState.Outside) + 1
 if (face != noone)
 	draw_sprite_ext(face, done ? 0 : frame / 4, x + vx + (20 * b), y + vy + (24 * b), b, b, 0, c_white, 1)
+
+var text_x = x + offset_x
+var text_y = y + offset_y
+
+// formatting
+var text_color = basecolor
+var _shake = shake
 
 for (var i = 1; i <= progress; i++) {
 	var char = string_char_at(msg, i)
@@ -33,6 +35,13 @@ for (var i = 1; i <= progress; i++) {
 				text_color = global.textcolor[$ args[1]] ?? basecolor
 			break
 			
+			case "shake":
+				if (array_length(args) > 1)
+					_shake = string_digits(args[1])
+				else
+					_shake = 0
+			break
+			
 			case "icon":
 				dialogue_drawicon(args[1], text_x + vx, text_y + vy)
 			break
@@ -55,8 +64,8 @@ for (var i = 1; i <= progress; i++) {
 	}
 	
 	if (draw_char != "") {
-		var ch_x = round(random(shake)) - shake / 2
-		var ch_y = round(random(shake)) - shake / 2
+		var ch_x = round(random(_shake)) - _shake / 2
+		var ch_y = round(random(_shake)) - _shake / 2
 		
 		if (wave != 0) {
 			var wavedir = (i + frame) * wavespeed

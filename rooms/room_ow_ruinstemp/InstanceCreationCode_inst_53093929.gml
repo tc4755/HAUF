@@ -1,6 +1,6 @@
 dialogue_choicerpreset_yesno()
 mymsg = [
-	"* (I want to show you something.^1)&* Ribbit.",
+	"* (I want to show \\shake 1;you\\shake; something.^1)&* Ribbit.",
 	"* (Fight the frog?)^1\\choice;\n\n         Yes         No"
 ]
 
