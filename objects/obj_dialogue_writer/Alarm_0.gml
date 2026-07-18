@@ -53,6 +53,12 @@ while (skips > 0 and progress < string_length(msg)) {
 				skippable = !skippable
 			break
 			
+			// type multiple characters at once
+			// arg 1: how many characters to type
+			case "addskips":
+				skips += string_digits(args[1])
+			break
+			
 			case "sound":
 				var sound = global.textsfx[$ args[1]] ?? noone
 			break
