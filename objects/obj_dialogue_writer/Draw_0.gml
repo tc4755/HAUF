@@ -12,6 +12,7 @@ var text_y = y + offset_y
 var text_color = basecolor
 var _shake = shake
 var _wave = wave
+var _rainbow = -1
 
 for (var i = 1; i <= progress; i++) {
 	var char = string_char_at(msg, i)
@@ -50,6 +51,13 @@ for (var i = 1; i <= progress; i++) {
 					_wave = wave
 			break
 			
+			case "rainbow":
+				if (array_length(args) > 1)
+					_rainbow = string_digits(args[1])
+				else
+					_rainbow = -1
+			break
+			
 			case "icon":
 				dialogue_drawicon(args[1], text_x + vx, text_y + vy)
 			break
@@ -81,7 +89,11 @@ for (var i = 1; i <= progress; i++) {
 			ch_y += lengthdir_y(_wave, wavedir)
 		}
 		
-		draw_set_colour(text_color)
+		if (_rainbow == -1)
+			draw_set_colour(text_color)
+		else
+			draw_set_colour(make_colour_hsv(((i * 5) + frame * 2) % 256, 255 - _rainbow, 255))
+		
 		draw_set_font(font)
 		draw_text_transformed(text_x + vx + ch_x, text_y + vy + ch_y, draw_char, 1, 1, 0)
 		
