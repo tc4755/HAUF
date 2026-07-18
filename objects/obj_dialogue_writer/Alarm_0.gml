@@ -45,6 +45,14 @@ while (skips > 0 and progress < string_length(msg)) {
 				dialogue_typersetup(typer)
 			break
 			
+			case "skip":
+				event_user(0)
+			break
+			
+			case "toggleskip":
+				skippable = !skippable
+			break
+			
 			case "sound":
 				var sound = global.textsfx[$ args[1]] ?? noone
 			break
