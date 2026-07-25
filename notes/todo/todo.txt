@@ -1,4 +1,5 @@
 ## additions
+- text wrap function
 
 
 ## bugs

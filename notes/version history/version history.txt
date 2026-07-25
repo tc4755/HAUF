@@ -97,4 +97,4 @@
 		- rewrite writers
 		- add new text tags:
 			- shake, wave, rainbow
-			- skip, toggleskip
+			- skip, toggleskip, addskips
