@@ -169,6 +169,7 @@
     {"id":{"name":"obj_ownpc_cutsceneexample","path":"objects/obj_ownpc_cutsceneexample/obj_ownpc_cutsceneexample.yy",},},
     {"id":{"name":"obj_ownpc_fadedribbon","path":"objects/obj_ownpc_fadedribbon/obj_ownpc_fadedribbon.yy",},},
     {"id":{"name":"obj_ownpc_froggit","path":"objects/obj_ownpc_froggit/obj_ownpc_froggit.yy",},},
+    {"id":{"name":"obj_ownpc_readable","path":"objects/obj_ownpc_readable/obj_ownpc_readable.yy",},},
     {"id":{"name":"obj_ownpc_savepoint","path":"objects/obj_ownpc_savepoint/obj_ownpc_savepoint.yy",},},
     {"id":{"name":"obj_ownpc_sign","path":"objects/obj_ownpc_sign/obj_ownpc_sign.yy",},},
     {"id":{"name":"obj_ownpc_swimmingdummy","path":"objects/obj_ownpc_swimmingdummy/obj_ownpc_swimmingdummy.yy",},},

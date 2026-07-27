@@ -92,9 +92,12 @@
 		- game over music
 		- ut accuracy: make pressing up or down on won/fleeing screens play sounds
 
-- 0.0.5
-	- 0.0.5.0
+- 0.1.0
+	- 0.1.0.0
 		- rewrite writers
 		- add new text tags:
 			- shake, wave, rainbow
 			- skip, toggleskip, addskips
+		- rearrange files for easier mapping
+		- add generic readable npc
+		- more intuitive marker sprite

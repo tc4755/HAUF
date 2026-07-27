@@ -8,8 +8,8 @@
   "name":"obj_ow_shopdoor",
   "overriddenProperties":[],
   "parent":{
-    "name":"common",
-    "path":"folders/objects/overworld/npc/common.yy",
+    "name":"collision",
+    "path":"folders/objects/overworld/collision.yy",
   },
   "parentObjectId":{
     "name":"obj_ownpc__contact",

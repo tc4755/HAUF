@@ -8,8 +8,8 @@
   "name":"obj_ow_marker",
   "overriddenProperties":[],
   "parent":{
-    "name":"overworld",
-    "path":"folders/objects/overworld.yy",
+    "name":"collision",
+    "path":"folders/objects/overworld/collision.yy",
   },
   "parentObjectId":null,
   "persistent":false,

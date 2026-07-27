@@ -1,9 +1,7 @@
 {
   "$GMObject":"",
   "%Name":"obj_ownpc_sign",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "eventList":[],
   "managed":true,
   "name":"obj_ownpc_sign",
   "overriddenProperties":[],
@@ -12,8 +10,8 @@
     "path":"folders/objects/overworld/npc/common.yy",
   },
   "parentObjectId":{
-    "name":"obj_ownpc__solid",
-    "path":"objects/obj_ownpc__solid/obj_ownpc__solid.yy",
+    "name":"obj_ownpc_readable",
+    "path":"objects/obj_ownpc_readable/obj_ownpc_readable.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
