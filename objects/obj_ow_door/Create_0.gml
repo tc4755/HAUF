@@ -5,6 +5,7 @@ interact_begin = function() {
 	global.interacting = true
 	facing = obj_mainchara.facing
 	
+	room_persistent = false
 	room_set_persistent(targetroom, false)
 	
 	global.markerid = markerid

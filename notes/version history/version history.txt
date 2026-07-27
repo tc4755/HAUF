@@ -102,3 +102,4 @@
 		- add generic readable npc
 		- more intuitive marker sprite
 		- make battle transition set interacting
+		- make doors set persistent for current room too
