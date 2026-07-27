@@ -101,3 +101,4 @@
 		- rearrange files for easier mapping
 		- add generic readable npc
 		- more intuitive marker sprite
+		- make battle transition set interacting

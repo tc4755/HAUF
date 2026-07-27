@@ -15,3 +15,5 @@ audio_pause_sound(obj_music.mus)
 
 alarm[0] = 1
 alarm[1] = 32
+
+global.interacting = true
