@@ -116,6 +116,7 @@
     {"name":"obj_ow_door","order":6,"path":"objects/obj_ow_door/obj_ow_door.yy",},
     {"name":"obj_ow_marker","order":8,"path":"objects/obj_ow_marker/obj_ow_marker.yy",},
     {"name":"obj_ow_shopdoor","order":7,"path":"objects/obj_ow_shopdoor/obj_ow_shopdoor.yy",},
+    {"name":"obj_ow_tileanimator","order":6,"path":"objects/obj_ow_tileanimator/obj_ow_tileanimator.yy",},
     {"name":"obj_ownpc__base","order":1,"path":"objects/obj_ownpc__base/obj_ownpc__base.yy",},
     {"name":"obj_ownpc__contact","order":4,"path":"objects/obj_ownpc__contact/obj_ownpc__contact.yy",},
     {"name":"obj_ownpc__interact","order":3,"path":"objects/obj_ownpc__interact/obj_ownpc__interact.yy",},

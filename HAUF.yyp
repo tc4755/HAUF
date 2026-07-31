@@ -160,6 +160,7 @@
     {"id":{"name":"obj_ow_marker","path":"objects/obj_ow_marker/obj_ow_marker.yy",},},
     {"id":{"name":"obj_ow_menu","path":"objects/obj_ow_menu/obj_ow_menu.yy",},},
     {"id":{"name":"obj_ow_shopdoor","path":"objects/obj_ow_shopdoor/obj_ow_shopdoor.yy",},},
+    {"id":{"name":"obj_ow_tileanimator","path":"objects/obj_ow_tileanimator/obj_ow_tileanimator.yy",},},
     {"id":{"name":"obj_ownpc__base","path":"objects/obj_ownpc__base/obj_ownpc__base.yy",},},
     {"id":{"name":"obj_ownpc__contact","path":"objects/obj_ownpc__contact/obj_ownpc__contact.yy",},},
     {"id":{"name":"obj_ownpc__interact","path":"objects/obj_ownpc__interact/obj_ownpc__interact.yy",},},
