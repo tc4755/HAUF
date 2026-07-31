@@ -9,7 +9,10 @@
     "name":"collision",
     "path":"folders/objects/overworld/collision.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_solid_parent",
+    "path":"objects/obj_solid_parent/obj_solid_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

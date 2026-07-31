@@ -104,3 +104,5 @@
 		- make battle transition set interacting
 		- make doors set persistent for current room too
 		- add tile animator and demonstrate it
+		- add collidable prop object
+		- add solid parent
