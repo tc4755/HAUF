@@ -106,3 +106,4 @@
 		- add tile animator and demonstrate it
 		- add collidable prop object
 		- add solid parent
+		- make npc interaction more accurate
