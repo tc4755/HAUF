@@ -107,7 +107,7 @@ if (!global.interacting) {
 		}
 		
 		#region diagonal handling
-			if (dirx == 1) {  // going right
+			if (dirx == 1 and diry == 0) {  // going right
 				if (instance_position(bbox_right, bbox_bottom, obj_solid_ddownright)) {
 					if (!place_meeting(x, y - modspeed, obj_solid_parent))
 						y -= modspeed
@@ -120,7 +120,7 @@ if (!global.interacting) {
 				if (place_meeting(x, y, obj_solid_parent))
 					x = xprevious
 			}
-			if (dirx == -1) {  // going left
+			if (dirx == -1 and diry == 0) {  // going left
 				if (instance_position(bbox_left, bbox_bottom, obj_solid_ddownleft)) {
 					if (!place_meeting(x, y - modspeed, obj_solid_parent))
 						y -= modspeed
