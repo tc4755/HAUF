@@ -107,3 +107,5 @@
 		- add collidable prop object
 		- add solid parent
 		- make npc interaction more accurate
+		- completely change diagonal collision handling
+		- fix ruins tileset

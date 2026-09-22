@@ -53,38 +53,6 @@ if (!global.interacting) {
 				if (dirx == -1 and diry == -1 and oldfacing == Facing.Right)
 					facing = Facing.Left
 			}
-			
-			// diagonal
-			if (dirx == 1) {  // going right
-				for (step = 0; step < modspeed; step++)
-					if (instance_position(bbox_right - step, bbox_bottom, obj_solid_ddownright)) {
-						y -= modspeed - step
-						break
-					}
-				for (step = 0; step < modspeed; step++)
-					if (instance_position(bbox_right - step, bbox_top, obj_solid_dupright)) {
-						y += modspeed - step
-						break
-					}
-				
-				if (place_meeting(x, y, [obj_solid_ddownright, obj_solid_dupright]))
-					x = xprevious
-			}
-			if (dirx == -1) {  // going left
-				for (step = 0; step < modspeed; step++)
-					if (instance_position(bbox_left + step, bbox_bottom, obj_solid_ddownleft)) {
-						y -= modspeed - step
-						break
-					}
-				for (step = 0; step < modspeed; step++)
-					if (instance_position(bbox_left + step, bbox_top, obj_solid_dupleft)) {
-						y += modspeed - step
-						break
-					}
-				
-				if (place_meeting(x, y, [obj_solid_ddownleft, obj_solid_dupleft]))
-					x = xprevious
-			}
 		}
 		
 		// vertical
@@ -136,39 +104,84 @@ if (!global.interacting) {
 				if !((dirx == -1 and facing == Facing.Left) or (dirx == 1 and facing == Facing.Right))
 					facing = 1 - diry
 			}
-			
-			// diagonal
-			if (diry = 1) {  // going down
-				for (step = 0; step < modspeed; step++)
-					if (instance_position(bbox_right, bbox_bottom - step, obj_solid_ddownright)) {
-						x -= modspeed - step
-						break
-					}
-				for (step = 0; step < modspeed; step++)
-					if (instance_position(bbox_left, bbox_bottom - step, obj_solid_ddownleft)) {
-						x += modspeed - step
-						break
-					}
-				
-				if (place_meeting(x, y, [obj_solid_ddownright, obj_solid_ddownleft]))
-					y = yprevious
-			}
-			if (diry = -1) {  // going up
-				for (step = 0; step < modspeed; step++)
-					if (instance_position(bbox_right, bbox_top + step, obj_solid_dupright)) {
-						x -= modspeed - step
-						break
-					}
-				for (step = 0; step < modspeed; step++)
-					if (instance_position(bbox_left, bbox_top + step, obj_solid_dupleft)) {
-						x += modspeed - step
-						break
-					}
-				
-				if (place_meeting(x, y, [obj_solid_dupright, obj_solid_dupleft]))
-					y = yprevious
-			}
 		}
+		
+		#region diagonal handling
+			if (dirx == 1) {  // going right
+				if (instance_position(bbox_right, bbox_bottom, obj_solid_ddownright)) {
+					if (!place_meeting(x, y - modspeed, obj_solid_parent))
+						y -= modspeed
+				}
+				if (instance_position(bbox_right, bbox_top, obj_solid_dupright)) {
+					if (!place_meeting(x, y + modspeed, obj_solid_parent))
+						y += modspeed
+				}
+				
+				if (place_meeting(x, y, obj_solid_parent))
+					x = xprevious
+			}
+			if (dirx == -1) {  // going left
+				if (instance_position(bbox_left, bbox_bottom, obj_solid_ddownleft)) {
+					if (!place_meeting(x, y - modspeed, obj_solid_parent))
+						y -= modspeed
+				}
+				if (instance_position(bbox_left, bbox_top, obj_solid_dupleft)) {
+					if (!place_meeting(x, y + modspeed, obj_solid_parent))
+						y += modspeed
+				}
+				
+				if (place_meeting(x, y, obj_solid_parent))
+					x = xprevious
+			}
+			if (diry == 1 and dirx == 0) {  // going down
+				if (instance_position(bbox_right, bbox_bottom, obj_solid_ddownright)) {
+					if (!place_meeting(x - modspeed, y, obj_solid_parent))
+						x -= modspeed
+				}
+				if (instance_position(bbox_left, bbox_bottom, obj_solid_ddownleft)) {
+					if (!place_meeting(x + modspeed, y, obj_solid_parent))
+						x += modspeed
+				}
+				
+				if (place_meeting(x, y, obj_solid_parent))
+					y = yprevious
+			} else if (diry == 1) {
+				if (instance_position(bbox_right, bbox_bottom, obj_solid_ddownright)) {
+					y -= modspeed
+				}
+				if (instance_position(bbox_left, bbox_bottom, obj_solid_ddownleft)) {
+					y -= modspeed
+				}
+			}
+			if (diry == -1 and dirx == 0) {  // going up
+				if (instance_position(bbox_right, bbox_top, obj_solid_dupright)) {
+					if (!place_meeting(x - modspeed, y, obj_solid_parent))
+						x -= modspeed
+				}
+				if (instance_position(bbox_left, bbox_top, obj_solid_dupleft)) {
+					if (!place_meeting(x + modspeed, y, obj_solid_parent))
+						x += modspeed
+				}
+				
+				if (place_meeting(x, y, obj_solid_parent))
+					y = yprevious
+			} else if (diry == -1) {
+				if (instance_position(bbox_right, bbox_top, obj_solid_dupright)) {
+					facing = Facing.Up
+					y += modspeed
+				}
+				if (instance_position(bbox_left, bbox_top, obj_solid_dupleft)) {
+					facing = Facing.Up
+					y += modspeed
+				}
+			}
+		#endregion
+		
+		if (place_meeting(x, y, obj_solid_parent)) {
+			x = xprevious
+			y = yprevious
+		}
+		
 		
 		image_speed = modspeed
 		

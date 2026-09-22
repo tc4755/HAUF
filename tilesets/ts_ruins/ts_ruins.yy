@@ -8,7 +8,7 @@
     "TileSerialiseData":[],
   },
   "name":"ts_ruins",
-  "out_columns":17,
+  "out_columns":21,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
@@ -34,5 +34,5 @@
   "tileWidth":20,
   "tilexoff":1,
   "tileyoff":1,
-  "tile_count":288,
+  "tile_count":448,
 }

@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_ruins_tiles",
   "bboxMode":0,
-  "bbox_bottom":189,
+  "bbox_bottom":252,
   "bbox_left":0,
   "bbox_right":672,
   "bbox_top":0,
@@ -12,11 +12,11 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"de1f6c77-a5a2-4956-aef3-c6fcb29bc73f","name":"de1f6c77-a5a2-4956-aef3-c6fcb29bc73f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"d1c7305a-6581-42ca-9130-6c0d6e63723e","name":"d1c7305a-6581-42ca-9130-6c0d6e63723e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":190,
+  "height":300,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"696cc0a0-427b-418d-83b3-16d59697fe4f","blendMode":0,"displayName":"default","isLocked":false,"name":"696cc0a0-427b-418d-83b3-16d59697fe4f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -88,8 +88,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"de1f6c77-a5a2-4956-aef3-c6fcb29bc73f","path":"sprites/spr_ruins_tiles/spr_ruins_tiles.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f37d3ff5-e0de-4e29-b8b3-f85489299e4f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d1c7305a-6581-42ca-9130-6c0d6e63723e","path":"sprites/spr_ruins_tiles/spr_ruins_tiles.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"11f223a3-d68f-4ae6-8b04-85d98937bf13","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
