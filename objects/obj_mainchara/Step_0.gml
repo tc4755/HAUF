@@ -1,7 +1,8 @@
 if (global.feature.facingdelay)
 	sprite_index = facingsprite[facing]
 
-if (!global.interacting) {
+
+if (true) {
 	if (canmove and (dirx != 0 or diry != 0)) {
 		var canface = true
 		var oldspeed = modspeed
@@ -197,7 +198,7 @@ if (!global.interacting) {
 		}
 	}
 	
-	if (obj_input.confirm)
+	if (!global.interacting and obj_input.confirm)
 		event_user(0)
 }
 
