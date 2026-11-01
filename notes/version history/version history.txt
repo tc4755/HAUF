@@ -109,3 +109,4 @@
 		- make npc interaction more accurate
 		- completely change diagonal collision handling
 		- fix ruins tileset
+		- fix bug where an old writer might not be destroyed when pressing really fast

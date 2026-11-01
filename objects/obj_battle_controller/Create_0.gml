@@ -13,7 +13,7 @@ nextstate = BattleState.MonTurn
 transitioning = false
 
 writer = noone
-oldwriter = noone
+oldwriters = []
 music = noone
 
 quickmode = false // quick encounter mode

@@ -2,7 +2,7 @@
 
 if (instance_exists(writer)) {
 	if (global.feature.battle_menu_overlap)
-		oldwriter = writer
+		array_push(oldwriters, writer)
 	else
 		instance_destroy(writer)
 }
