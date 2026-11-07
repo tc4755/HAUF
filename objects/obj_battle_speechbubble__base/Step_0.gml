@@ -1,12 +1,14 @@
-if (!done and writer.done) {
+if (!done and (!instance_exists(writer) or writer.done)) {
 	var d = true
 	with (obj_battle_speechbubble__base)
-		if (!writer.done)
+		if (instance_exists(writer) and !writer.done)
 			d = false
 	
 	if (d) {
 		done = true
-		writer.confirmable = true
+		
+		if (instance_exists(writer))
+			writer.confirmable = true
 	}
 }
 
