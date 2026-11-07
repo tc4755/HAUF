@@ -119,10 +119,10 @@ switch (state) {
         
 		if (obj_input.confirm) {
 			if (cursor.buyprompt == 0) {
-                if (global.save.stat.gold >= buydata[cursor.buyprompt].price) {
+                if (global.save.stat.gold >= buydata[cursor.buy].price) {
                     if (array_length(global.save.item) < global.maxitems) {
-                        array_push(global.save.item, buydata[cursor.buyprompt].item)
-                        global.save.stat.gold -= buydata[cursor.buyprompt].price
+                        array_push(global.save.item, buydata[cursor.buy].item)
+                        global.save.stat.gold -= buydata[cursor.buy].price
                         buycurrentflavor = "buy_success"
                         audio_play_sound(snd_shop_buy, 1, false)
                     } else
