@@ -22,6 +22,7 @@ expreward = 2			// exp given on kill
 
 hpbarwidth = 100		// width of hp bar
 hpbaryoff = 0			// y offset of hp bar
+hpbarxoff = 0			// x offset of hp bar
 
 lowhpspare = true		// can be spared at low hp?
 spareable = false		// spareable? usually set after creation, but whimsun exists

@@ -2,7 +2,7 @@
 
 justhurt = true
 
-instance_create_depth(x, y - hpbaryoff, depth - 1, obj_battle_damage)
+instance_create_depth(x + hpbarxoff, y - hpbaryoff, depth - 1, obj_battle_damage)
 
 if (!global.missed) {
 	shake = 8
