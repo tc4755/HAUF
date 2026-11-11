@@ -115,3 +115,4 @@
 		- add an HP bar x offset variable to monster objects
 		- fix an offset with shuddering on monsters
 		- make positioning of damage numbers more accurate
+		- remove a completely redundant line
