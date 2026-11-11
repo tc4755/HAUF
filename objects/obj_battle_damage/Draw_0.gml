@@ -2,7 +2,7 @@ if (text != "MISS") {
 	var txlen = string_length(text)
 	for (var i = 0; i < txlen; i++) {
 		var ch = string_char_at(text, i)
-		draw_sprite_ext(spr_battle_damagenumber, ch, x + (i * 32) - (txlen * 16), y - 36, 1, 1, 0, color, 1)
+		draw_sprite_ext(spr_battle_damagenumber, ch, x + (i * 32) - (txlen * 16) - 4, y - 36, 1, 1, 0, color, 1)
 	}
 	
 	if (y > bary) {
