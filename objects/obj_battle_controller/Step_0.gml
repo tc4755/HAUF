@@ -222,7 +222,7 @@ switch (global.battlestate) {
 				event_user(3)
 			} else { 						// flee
 				var flee = false
-				if (global.save.stat.armor == Item.Bandage)
+				if (global.items[$ global.save.stat.weapon][$ "always_flee"] ?? false) or (global.items[$ global.save.stat.armor][$ "always_flee"] ?? false)
 					flee = true
 				else if (irandom_range(0, 10) < (5 + global.turn))
 					flee = true

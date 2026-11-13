@@ -8,7 +8,7 @@ interact_begin = function() {
 	global.interacting = true
 	interacting = true
 	
-	if (item_add(Item.FadedRibbon)) {
+	if (item_add("Ribbon")) {
 		global.msg = ["* You found a Faded Ribbon."]
 		global.save.areas.ruins.story.tookribbon = true
 	} else

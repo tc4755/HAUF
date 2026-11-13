@@ -5,22 +5,22 @@ music = audio_play_sound(mus_shop, 2, true, , , 2)
 
 buydata = [
 	{
-		item : Item.MonsterCandy,
+		item : "MnstrCndy",
 		label : "10G - Monster Candy",
 		price : 10,
 		info : "Heals 10HP\nExample item"
 	}, {
-		item : Item.MonsterCandy,
+		item : "MnstrCndy",
 		label : "10G - Monster Candy",
 		price : 10,
 		info : "Heals 10HP\nExample item"
 	}, {
-		item : Item.MonsterCandy,
+		item : "MnstrCndy",
 		label : "10G - Monster Candy",
 		price : 10,
 		info : "Heals 10HP\nExample item"
 	}, {
-		item : Item.MonsterCandy,
+		item : "MnstrCndy",
 		label : "10G - Monster Candy",
 		price : 10,
 		info : "Heals 10HP\nExample item"

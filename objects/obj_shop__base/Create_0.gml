@@ -13,7 +13,7 @@ with (obj_shopkeeper__base)
 
 buydata = [
 	{
-		item : Item.MonsterCandy,
+		item : "MnstrCndy",
 		label : "10G - Monster Candy",
 		price : 10,
 		info : "Heals 10HP\nExample item"

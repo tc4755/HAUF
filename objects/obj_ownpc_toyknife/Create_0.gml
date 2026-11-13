@@ -8,7 +8,7 @@ interact_begin = function() {
 	global.interacting = true
 	interacting = true
 	
-	if (item_add(Item.ToyKnife)) {
+	if (item_add("Toy Knife")) {
 		global.msg = ["* You found the Toy Knife."]
 		global.save.areas.ruins.story.tookknife = true
 	} else

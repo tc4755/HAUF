@@ -14,7 +14,7 @@ function save_new(newname) {
 		// boxes
 		storage : {
 			box : [
-				Item.MonsterCandy
+				"MnstrCndy"
 			]
 		},
 		
@@ -25,8 +25,8 @@ function save_new(newname) {
 			xp : 0,
 			lv : 1,
 			hp : 20,
-			weapon : Item.Stick,
-			armor : Item.Bandage,
+			weapon : "Stick",
+			armor : "Bandage",
 		},
 		
 		// things the player did in battle

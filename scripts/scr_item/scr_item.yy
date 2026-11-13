@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"scr_iteminfo",
+  "%Name":"scr_item",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"scr_iteminfo",
+  "name":"scr_item",
   "parent":{
     "name":"game",
     "path":"folders/scripts/game.yy",

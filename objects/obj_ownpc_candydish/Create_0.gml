@@ -18,7 +18,7 @@ interact_begin = function() {
 interact_chain = function() {
 	if (++dialoguei < 2) {
 		if (global.choice == 0) {
-			if (item_add(Item.MonsterCandy)) {
+			if (item_add("MnstrCndy")) {
 				var candies = global.save.areas.ruins.story.candiestook++
 				
 				if (candies < 1)

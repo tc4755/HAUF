@@ -53,16 +53,22 @@ function stats_lvcheck() {
 }
 
 function stats_atkdef() {
-	var atk = 0
-	var def = 0
-	switch (global.save.stat.armor) {
-		case Item.Bandage:		global.defit = 0		break
-		case Item.FadedRibbon:	global.defit = 3		break
-	}
-	switch (global.save.stat.weapon) {
-		case Item.Stick:		global.atkit = 0		break
-		case Item.ToyKnife:		global.atkit = 3		break
-	}
+	global.atkit = 0
+	global.defit = 0
+	
+	var weapon = global.items[$ global.save.stat.weapon]
+	var armor = global.items[$ global.save.stat.armor]
+	
+	if (variable_struct_exists(weapon, "atk"))
+		global.atkit += weapon.atk
+	if (variable_struct_exists(armor, "atk"))
+		global.atkit += armor.atk
+	
+	if (variable_struct_exists(weapon, "def"))
+		global.defit += weapon.def
+	if (variable_struct_exists(armor, "def"))
+		global.defit += armor.def
+	
 	
 	global.atk = global.atkraw + global.atkit
 	global.def = global.defraw + global.defit
