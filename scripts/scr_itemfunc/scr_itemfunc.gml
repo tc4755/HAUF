@@ -25,7 +25,8 @@ function item_use(slot) {
 		var itemid = global.save.item[slot]
 		var item = global.items[$ itemid]
 		
-		item.use()
+		if (variable_struct_exists(item, "use"))
+			item.use()
 		
 		if (variable_struct_exists(item, "heal")) {
 			var info = stats_heal(item.heal)
