@@ -117,3 +117,4 @@
 		- make positioning of damage numbers more accurate
 		- remove a completely redundant line
 		- make it easier to create obj_battle_indicator
+		- un-hardcode items
