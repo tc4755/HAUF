@@ -84,6 +84,7 @@ else if (global.battlestate == BattleState.ItemSelect)
 	uigridright = 248
 
 if (!transitioning) {
+	obj_battle_soul.visible = true
 	obj_battle_soul.x = global.boxsize.x1 + 35 + ((cursor % 2) * uigridright)
 	obj_battle_soul.y = global.boxsize.y1 + 31 + (floor(cursor / 2) * 32)
 }

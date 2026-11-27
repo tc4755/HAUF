@@ -75,6 +75,7 @@ function battle_boxsize_fill() {
  */
 function battle_box_centersoul() {
 	with (obj_battle_soul) {
+		visible = true
 		x = (global.boxsize.x1 + global.boxsize.x2) / 2
 		y = (global.boxsize.y1 + global.boxsize.y2) / 2
 	}

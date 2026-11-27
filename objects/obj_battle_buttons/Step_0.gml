@@ -60,6 +60,7 @@ if (global.battlestate == BattleState.Buttons) {
 		audio_play_sound(snd_select, 1, false)
 	}
 	
+	soul.visible = true
 	soul.y = btny + 22
 	soul.x = btnx[button] + 16
 }

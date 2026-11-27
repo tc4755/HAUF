@@ -118,3 +118,4 @@
 		- remove a completely redundant line
 		- make it easier to create obj_battle_indicator
 		- un-hardcode items
+		- separate soul visibility from x (this may backfire)

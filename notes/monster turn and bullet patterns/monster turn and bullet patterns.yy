@@ -1,5 +1,5 @@
 {
-  "$GMNotes":"v1",
+  "$GMNotes":"v2",
   "%Name":"monster turn and bullet patterns",
   "name":"monster turn and bullet patterns",
   "parent":{

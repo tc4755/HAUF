@@ -25,7 +25,7 @@ switch (global.battlestate) {
 			with (obj_battle_box) event_user(0)
 			if (oldtop > global.boxsize.y1) {
 				transitioning = true
-				obj_battle_soul.x = -999
+				obj_battle_soul.visible = false
 			}
 			
 			if (!doprevcursor)
@@ -66,7 +66,7 @@ switch (global.battlestate) {
 		if (statejustchanged) {
 			statejustchanged = false
 			battle_boxsize_reset()
-			obj_battle_soul.x = -999
+			obj_battle_soul.visible = false
 			instance_create_depth(global.boxsize.x1 + 1, global.boxsize.y1 + 1, -10, obj_battle_fightqte_target)
 			event_user(0)
 		}
@@ -87,7 +87,7 @@ switch (global.battlestate) {
 			with (obj_battle_box) event_user(0)
 			if (oldtop > global.boxsize.y1) {
 				transitioning = true
-				obj_battle_soul.x = -999
+				obj_battle_soul.visible = false
 			}
 			
 			event_user(2)
@@ -143,7 +143,7 @@ switch (global.battlestate) {
 	
 	case BattleState.Dialogue:
 		if (statejustchanged) {
-			obj_battle_soul.x = -999
+			obj_battle_soul.visible = false
 			battle_boxsize_reset()
 			event_user(0)
 			statejustchanged = false
@@ -179,7 +179,7 @@ switch (global.battlestate) {
 	break
 	
 	case BattleState.MonTurnEnd:
-		obj_battle_soul.x = -999
+		obj_battle_soul.visible = false
 		if (obj_battle_box.matching) {
 			global.turn++
 			global.monturnprogress = 0
@@ -276,7 +276,7 @@ switch (global.battlestate) {
 	case BattleState.Victory:
 		if (!won) {
 			won = true
-			obj_battle_soul.x = -999
+			obj_battle_soul.visible = false
 			battle_boxsize_reset()
 			obj_battle_box.instant = true
 			audio_stop_sound(music)
