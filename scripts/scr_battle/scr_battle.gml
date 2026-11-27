@@ -31,7 +31,7 @@ function battle_end(fadeslowly = false) {
 }
 
 /**
- * Gives rewards after battle and returns them. Array order is gold, exp, lv
+ * Gives rewards after battle and returns them. returns array [gold, exp, lv]
  */
 function battle_rewards() {
 	var addgold = 0
