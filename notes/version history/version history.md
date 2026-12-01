@@ -92,8 +92,8 @@
 		- game over music
 		- ut accuracy: make pressing up or down on won/fleeing screens play sounds
 
-- 0.1.0
-	- 0.1.0.0
+- 0.0.90
+	- 0.0.90.0
 		- rewrite writers
 		- add new text tags:
 			- shake, wave, rainbow
